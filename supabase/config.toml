@@ -1,0 +1,15 @@
+# BRIEF / IDENTITY v5.2.2
+[functions.create-brief-submission]
+verify_jwt = false
+
+# Público por diseño, pero protegido en handler con origen + token de expediente.
+[functions.notify-brief-submission]
+verify_jwt = false
+
+# Endpoint de cron. El handler exige CLEANUP_CRON_SECRET y la purga está desactivada por defecto.
+[functions.cleanup-expired-briefs]
+verify_jwt = false
+
+# Monitor agregado; requiere el mismo secreto de cron, Resend y un presupuesto interno definido.
+[functions.storage-usage-alert]
+verify_jwt = false

@@ -1,0 +1,43 @@
+-- EJEMPLO OPERATIVO — no ejecutar sin adaptar y revisar en staging.
+-- 1) Almacena el secreto sin incluir su valor en el repositorio:
+-- select vault.create_secret('VALOR_REAL_DE_CLEANUP_CRON_SECRET', 'brief_identity_cleanup_secret');
+--
+-- 2) Programa HTTP POST a la Edge Function con un encabezado Bearer leído desde Vault.
+-- La sintaxis exacta debe ajustarse a las extensiones pg_cron / pg_net disponibles
+-- en tu proyecto Supabase y a la versión instalada. Ejemplo conceptual:
+--
+-- select cron.schedule(
+--   'brief-identity-cleanup-daily',
+--   '17 4 * * *',
+--   $$
+--     select net.http_post(
+--       url := 'https://PROJECT_REF.supabase.co/functions/v1/cleanup-expired-briefs',
+--       headers := jsonb_build_object(
+--         'Content-Type','application/json',
+--         'Authorization','Bearer ' || (select decrypted_secret from vault.decrypted_secrets where name='brief_identity_cleanup_secret' limit 1)
+--       ),
+--       body := '{}'::jsonb
+--     );
+--   $$
+-- );
+--
+-- No habilitar `RETENTION_DELETE_ENABLED=true` hasta contar con aprobación legal,
+-- un ensayo controlado y una restauración verificada. Revisar las respuestas de HTTP,
+-- Edge Function logs y objetos Storage después de cada ejecución.
+
+-- 3) Programa el monitor de capacidad con el mismo secreto; el destinatario,
+-- el presupuesto y los umbrales se configuran como Edge Function Secrets.
+-- select cron.schedule(
+--   'brief-identity-storage-alert-daily',
+--   '37 4 * * *',
+--   $$
+--     select net.http_post(
+--       url := 'https://PROJECT_REF.supabase.co/functions/v1/storage-usage-alert',
+--       headers := jsonb_build_object(
+--         'Content-Type','application/json',
+--         'Authorization','Bearer ' || (select decrypted_secret from vault.decrypted_secrets where name='brief_identity_cleanup_secret' limit 1)
+--       ),
+--       body := '{}'::jsonb
+--     );
+--   $$
+-- );

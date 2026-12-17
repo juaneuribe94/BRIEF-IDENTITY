@@ -1,0 +1,12 @@
+# Secrets and local state
+.env*
+!.env.example
+.DS_Store
+node_modules/
+.supabase/
+
+# Private assets - never upload
+private-assets/
+
+# Supabase local temporary files
+supabase/.temp/

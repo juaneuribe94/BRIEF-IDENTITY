@@ -1,0 +1,2162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10110f">
+<meta name="description" content="Brief / Identity: descubrimiento estratégico y adaptativo para construir identidades de marca con claridad.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brief / Identity — Descubrimiento estratégico de marca">
+<meta property="og:description" content="Un recorrido estratégico para descubrir la esencia, posicionamiento y sistema visual de tu marca.">
+<meta property="og:image" content="https://TU-DOMINIO.example/og-brief-identity.png">
+<meta property="og:url" content="https://TU-DOMINIO.example/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Brief / Identity | Descubrimiento estratégico de marca</title>
+<style>
+:root{
+ --bg:#10110f;--panel:#171916;--panel-2:#1d201b;--line:#30352d;--text:#f1f0e9;--muted:#a8ada0;
+ --accent:#c8f169;--accent-dark:#9cbd46;--accent-soft:rgba(200,241,105,.12);--danger:#ff897c;--warn:#f0c96b;
+ --radius:20px;--shadow:0 24px 70px rgba(0,0,0,.28)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% -10%,rgba(200,241,105,.08),transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
+button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shell{width:min(1180px,calc(100% - 44px));margin:0 auto;padding:28px 0 60px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:2px 0 22px;border-bottom:1px solid var(--line)}
+.brand{font-size:13px;font-weight:800;letter-spacing:.18em}.brand span{color:var(--accent)}.top-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.pill{border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--accent);letter-spacing:.04em;font-size:10px}.pill.neutral{color:var(--muted)}
+.dossier-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(23,25,22,.65);font-size:11px;color:var(--muted)}
+.dossier-bar-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dossier-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;color:var(--accent);background:#11130f;border:1px solid var(--line);padding:3px 8px;border-radius:7px}
+.dossier-select{background:#11130f;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:5px 9px;font-size:11px;max-width:250px}
+.mini-btn{border:1px solid var(--line);background:#1d201b;color:var(--text);border-radius:8px;padding:5px 10px;font-size:10px;font-weight:700;transition:.15s}.mini-btn:hover{border-color:#59634b;filter:brightness(1.1)}
+.mini-btn.danger-outline:hover{border-color:var(--danger);color:var(--danger)}
+.hero{display:grid;grid-template-columns:1.4fr .6fr;gap:35px;align-items:end;padding:32px 0 28px}.eyebrow,.kicker{color:var(--accent);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.18em}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.03;letter-spacing:-.055em;margin:13px 0 14px;max-width:760px}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{color:var(--muted);font-size:14px;max-width:650px;margin:0}.hero-aside{border:1px solid var(--line);background:rgba(23,25,22,.72);border-radius:18px;padding:18px}.hero-aside strong{display:block;font-size:13px;margin-bottom:6px}.hero-aside p{font-size:12px;line-height:1.6}.hero-stats{display:flex;gap:22px;margin-top:15px}.hero-stats div{font-size:11px;color:var(--muted)}.hero-stats b{display:block;color:var(--text);font-size:17px;letter-spacing:-.04em}
+.progress-wrap{margin:4px 0 24px}.progress-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;margin-bottom:9px}.progress-top strong{color:var(--text);font-weight:650}.progress-track{height:4px;background:#292d26;border-radius:99px;overflow:hidden}.progress-fill{height:100%;width:20%;background:var(--accent);border-radius:99px;transition:width .25s ease}
+.workspace{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;align-items:start}.steps{display:flex;flex-direction:column;gap:7px;position:sticky;top:18px}.step-link{width:100%;display:flex;align-items:center;gap:12px;text-align:left;border:1px solid transparent;background:transparent;color:var(--muted);padding:12px;border-radius:13px;transition:.18s}.step-link:hover{background:rgba(255,255,255,.035);color:var(--text)}.step-link.active{border-color:rgba(200,241,105,.3);background:var(--accent-soft);color:var(--text)}.step-index{width:29px;height:29px;border-radius:9px;background:#242820;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none}.step-link.active .step-index{background:var(--accent);color:#15180f}.step-copy b{display:block;font-size:12px;font-weight:700}.step-copy small{display:block;font-size:10px;color:var(--muted);margin-top:2px}.step-link.active .step-copy small{color:#c7d1b2}
+.form-card{min-width:0;background:linear-gradient(145deg,rgba(27,30,25,.98),rgba(21,23,20,.98));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}.form-head{padding:26px 30px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:flex-start}.form-head h2{font-size:25px;letter-spacing:-.04em;line-height:1.15;margin:8px 0 7px}.form-head p{font-size:12px;color:var(--muted);margin:0;max-width:610px}.step-counter{border:1px solid var(--line);border-radius:11px;padding:8px 10px;color:var(--muted);font-size:10px;white-space:nowrap}.step-counter b{color:var(--accent)}.form-body{padding:26px 30px 30px;min-height:440px}.form-foot{border-top:1px solid var(--line);padding:17px 30px;display:flex;align-items:center;justify-content:space-between;gap:12px}.save-state{font-size:10px;color:var(--muted)}.save-state:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin:0 7px 1px 0}
+.section-intro{margin:0 0 21px}.section-intro h3{font-size:15px;margin:0 0 5px;letter-spacing:-.02em}.section-intro p{font-size:11px;color:var(--muted);margin:0}.field{margin:0 0 22px}.field:last-child{margin-bottom:0}.field label,.field-label{display:block;font-size:12px;font-weight:700;margin-bottom:6px}
+.field-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.field-head label{margin-bottom:0;flex:1;min-width:200px}
+.recommend-chip{border:1px solid var(--line);background:#141712;color:var(--muted);border-radius:99px;padding:4px 10px;font-size:10px;font-weight:650;transition:.15s;white-space:nowrap}
+.recommend-chip:hover{border-color:#59634b;color:var(--text)}
+.recommend-chip.active{border-color:var(--accent-dark);background:var(--accent-soft);color:var(--accent)}
+.hint{font-size:10.5px;color:var(--muted);margin:0 0 9px;line-height:1.55}
+.context-example{display:block;font-size:10px;color:#b8c4a6;background:rgba(200,241,105,.05);border-left:2px solid rgba(200,241,105,.45);padding:6px 10px;border-radius:0 8px 8px 0;margin:0 0 9px;line-height:1.45}
+.text-input,.text-area,.select-input{width:100%;border:1px solid var(--line);background:#11130f;border-radius:12px;padding:12px 13px;color:var(--text);font-size:12px;transition:border .18s,box-shadow .18s}.text-input::placeholder,.text-area::placeholder{color:#747b6e}.text-input:focus,.text-area:focus,.select-input:focus{border-color:var(--accent-dark);box-shadow:0 0 0 3px rgba(200,241,105,.08);outline:0}.text-area{resize:vertical;min-height:80px}.input-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:22px}.input-grid:last-child{margin-bottom:0}.input-grid .field{margin-bottom:0}.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.type-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.choice{position:relative;min-height:60px;display:flex;align-items:flex-start;gap:10px;text-align:left;width:100%;padding:13px;border:1px solid var(--line);border-radius:13px;background:#141712;color:var(--text);transition:border .16s,background .16s,transform .16s}.choice:hover{border-color:#59634b;transform:translateY(-1px)}.choice.selected{border-color:var(--accent-dark);background:var(--accent-soft)}.choice-mark{width:16px;height:16px;border:1px solid #5a6252;border-radius:50%;flex:none;margin-top:1px;display:grid;place-items:center}.choice[data-mode="multi"] .choice-mark{border-radius:5px}.choice.selected .choice-mark{background:var(--accent);border-color:var(--accent)}.choice.selected .choice-mark:after{content:"✓";font-size:10px;font-weight:900;color:#171a12}.choice-text{min-width:0;flex:1}.choice-text b{display:block;font-size:11px;font-weight:700;line-height:1.35}.choice-text small{display:block;color:var(--muted);font-size:10px;line-height:1.45;margin-top:4px}.type-grid .choice{min-height:86px}.type-grid .choice-mark{margin-top:2px}.type-symbol{font-size:17px;line-height:1}.limit-note{font-size:10px;color:var(--muted);margin:8px 0 0}.tag{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:4px 8px;font-size:9px;color:var(--muted);margin:0 5px 5px 0}.subsection{margin-top:27px;padding-top:23px;border-top:1px solid var(--line)}.subsection h3{font-size:13px;margin:0 0 5px}.subsection>p{font-size:10.5px;color:var(--muted);margin:0 0 13px}
+.adaptive-box{margin:18px 0 22px;padding:16px;border:1px solid rgba(200,241,105,.24);background:rgba(200,241,105,.04);border-radius:15px}
+.adaptive-box h4{font-size:12px;color:var(--accent);margin:0 0 4px;letter-spacing:.02em}
+.adaptive-box>p{font-size:10.5px;color:var(--muted);margin:0 0 13px;line-height:1.5}
+.mark-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.mark-card{display:flex;flex-direction:column;gap:10px;text-align:left;padding:14px;border:1px solid var(--line);border-radius:14px;background:#141712;color:var(--text);transition:border .16s,background .16s,transform .16s}
+.mark-card:hover{border-color:#59634b;transform:translateY(-1px)}
+.mark-card.selected{border-color:var(--accent-dark);background:var(--accent-soft)}
+.mark-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mark-diagram{height:44px;border-radius:9px;background:#0e100d;border:1px solid #262b23;display:flex;align-items:center;justify-content:center;padding:6px 12px;color:var(--text)}
+.mark-card.selected .mark-diagram{border-color:rgba(200,241,105,.35);color:var(--accent)}
+.mark-body b{display:block;font-size:11px;font-weight:750;margin-bottom:3px}
+.mark-body small{display:block;font-size:10px;color:var(--muted);line-height:1.45}
+.mark-example{display:inline-block;margin-top:6px;font-size:9px;color:#8e9685;letter-spacing:.03em}
+.slider-list{display:grid;gap:10px}.slider-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:11px 14px;border:1px solid var(--line);border-radius:13px;background:#141712}.slider-pole{font-size:11px;color:var(--muted);line-height:1.3}.slider-pole.right{text-align:right}.slider-pole.active-pole{color:var(--text);font-weight:650}.slider-dots{display:flex;gap:6px;align-items:center}.slider-dot{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#11130f;color:var(--muted);font-size:10px;font-weight:750;display:grid;place-items:center;transition:.15s}.slider-dot:hover{border-color:#59634b;color:var(--text)}.slider-dot.active{background:var(--accent);border-color:var(--accent);color:#171a11}
+.readiness-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:18px}
+.readiness-item{border:1px solid var(--line);border-radius:11px;padding:10px;background:#131611}
+.readiness-item b{display:block;font-size:10px;color:var(--text);margin-bottom:3px}
+.readiness-item span{display:block;font-size:9px;color:var(--accent);font-weight:700}
+.readiness-item.partial span{color:var(--warn)}
+.readiness-item.missing span{color:var(--danger)}
+.validation-box{border:1px solid rgba(255,137,124,.4);background:rgba(255,137,124,.07);border-radius:14px;padding:14px 16px;margin:16px 0}
+.validation-box h4{font-size:12px;color:var(--danger);margin:0 0 6px}
+.validation-box p{font-size:10.5px;color:var(--muted);margin:0 0 10px}
+.validation-list{display:grid;gap:7px}
+.validation-item{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px;color:var(--text);background:#141211;border:1px solid rgba(255,137,124,.22);border-radius:9px;padding:7px 10px}
+.reference-card{display:grid;grid-template-columns:190px 1fr;gap:16px;align-items:center;padding:13px;border:1px solid rgba(200,241,105,.28);background:rgba(200,241,105,.055);border-radius:15px;margin:12px 0 22px}.reference-image{width:100%;height:120px;object-fit:contain;background:#000;border-radius:9px}.reference-card b{font-size:12px;display:block;margin-bottom:5px}.reference-card p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}.reference-badge{display:inline-block;font-size:9px;color:var(--accent);border:1px solid rgba(200,241,105,.3);border-radius:99px;padding:4px 7px;margin-top:9px;text-transform:uppercase;letter-spacing:.08em}.notice{padding:12px 14px;background:#20241b;border:1px solid #3b4630;border-radius:12px;color:#c9d3ba;font-size:10.5px;line-height:1.55;margin:17px 0}.divider{height:1px;background:var(--line);margin:22px 0}.error{display:none;color:var(--danger);font-size:10.5px;margin:10px 0 0}.error.show{display:block}.btn{border:1px solid var(--line);border-radius:11px;padding:11px 15px;font-size:11px;font-weight:750;transition:.16s;background:#242820;color:var(--text)}.btn:hover{filter:brightness(1.12)}.btn.primary{background:var(--accent);border-color:var(--accent);color:#171a11}.btn.ghost{background:transparent}.btn:disabled{opacity:.42;cursor:not-allowed;filter:none}.btn-row{display:flex;gap:8px;flex-wrap:wrap}.summary-box{background:#11130f;border:1px solid var(--line);border-radius:14px;padding:15px;max-height:420px;overflow:auto;white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;line-height:1.7;color:#dce1d4}.summary-section{margin-bottom:17px}.summary-section h3{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}.summary-line{font-size:11px;color:var(--muted);margin:4px 0}.summary-line b{color:var(--text);font-weight:650}.finish-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:#141712;margin-bottom:20px}.finish-card h3{font-size:13px;margin:0 0 6px}.finish-card p{font-size:10.5px;color:var(--muted);margin:0;line-height:1.6}.privacy{font-size:10px;color:var(--muted);line-height:1.6;margin-top:15px}
+.cloud-submit{margin:17px 0 12px;padding:16px;border:1px solid rgba(200,241,105,.3);border-radius:14px;background:rgba(200,241,105,.07)}
+.cloud-submit.locked{border-color:rgba(200,241,105,.55);background:rgba(200,241,105,.11)}
+.cloud-submit h3{font-size:13px;margin:0 0 5px}.cloud-submit p{font-size:10.5px;line-height:1.6;color:var(--muted);margin:0 0 12px}.cloud-submit .btn{width:100%;font-size:12px;padding:13px}.cloud-message{font-size:10.5px;line-height:1.55;margin-top:10px;color:var(--muted);white-space:pre-wrap}.cloud-message.success{color:var(--accent)}.cloud-message.error{color:var(--danger)}
+.privacy-box{margin:15px 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:#11130f}
+.privacy-details{font-size:10px;color:var(--muted);line-height:1.6;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #232720}
+.privacy-details p{margin:0 0 6px}.privacy-details p:last-child{margin-bottom:0}.privacy-details strong{color:var(--text)}
+.privacy-consent{display:flex;align-items:flex-start;gap:9px}
+.privacy-consent input{margin-top:3px;accent-color:var(--accent)}
+.privacy-consent label{font-size:10.5px;color:var(--text);line-height:1.5}
+.footer{text-align:center;color:#697063;font-size:10px;margin-top:27px}.hidden{display:none!important}
+.hp-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0}
+
+.asset-uploader{border:1px solid rgba(200,241,105,.24);background:rgba(200,241,105,.045);border-radius:15px;padding:16px;margin:18px 0 22px}
+.asset-uploader-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.asset-uploader-head h3{font-size:13px;margin:0 0 4px}.asset-uploader-head p{font-size:10px;color:var(--muted);margin:0;line-height:1.5}
+.asset-category{width:100%;margin:0 0 10px}
+.asset-drop{display:flex;align-items:center;justify-content:center;gap:12px;min-height:104px;border:1px dashed #68744e;border-radius:13px;background:#141811;padding:16px;text-align:center;cursor:pointer;transition:.18s}
+.asset-drop:hover{background:#1b2115;border-color:var(--accent)}.asset-drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.asset-drop strong{display:block;font-size:11px}.asset-drop small{display:block;color:var(--muted);font-size:10px;margin-top:4px;line-height:1.5}
+.asset-list{display:grid;gap:8px;margin-top:12px}.asset-item{display:flex;align-items:center;gap:10px;padding:9px;border:1px solid var(--line);border-radius:11px;background:#11130f;min-width:0}
+.asset-thumb{width:44px;height:44px;border-radius:8px;object-fit:cover;background:#252a20;display:grid;place-items:center;flex:none;color:var(--accent);font-size:10px;font-weight:800;overflow:hidden}
+.asset-info{min-width:0;flex:1}.asset-info b{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.asset-info small{display:block;color:var(--muted);font-size:9px;margin-top:3px}.asset-info .file-alert{color:var(--warn);font-weight:650}.asset-info .file-err{color:var(--danger);font-weight:650}
+.asset-remove{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:6px 8px;font-size:9px;flex:none}.asset-remove:hover{color:var(--danger);border-color:var(--danger)}
+.asset-empty{color:var(--muted);font-size:10px;padding:10px 2px}.asset-warning{color:#d7dcae;font-size:9.5px;line-height:1.5;margin:10px 0 0}
+.storage-alert{margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(240,201,107,.09);border:1px solid rgba(240,201,107,.35);color:var(--warn);font-size:10px;line-height:1.5}
+
+.config-alert{margin:12px 0;padding:11px 13px;border-radius:11px;border:1px solid rgba(240,201,107,.4);background:rgba(240,201,107,.08);color:var(--warn);font-size:10.5px;line-height:1.55}
+.turnstile-wrap{margin:12px 0 14px;min-height:16px}
+.shared-note{font-size:9.5px;color:#9da595;margin-left:4px}
+@media(max-width:850px){.shell{width:min(100% - 28px,700px)}.hero{grid-template-columns:1fr;gap:18px}.hero-aside{max-width:none}.workspace{grid-template-columns:1fr}.steps{position:static;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.step-link{padding:8px 5px;justify-content:center;gap:6px;flex-direction:column;text-align:center}.step-index{width:24px;height:24px;border-radius:7px}.step-copy b{font-size:9px}.step-copy small{display:none}.form-body{min-height:350px}.readiness-bar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.shell{width:calc(100% - 20px);padding-top:16px}.top-meta{font-size:9px}.top-meta .pill{display:none}.hero{padding:24px 0 18px}.hero h1{font-size:35px}.hero p{font-size:12px}.hero-stats{gap:16px}.form-head{padding:20px 17px 17px}.form-head h2{font-size:21px}.form-body{padding:20px 17px 23px}.form-foot{padding:14px 17px}.step-copy b{font-size:8px}.step-index{font-size:9px}.input-grid,.choice-grid,.type-grid,.mark-grid{grid-template-columns:1fr}.slider-row{grid-template-columns:1fr;gap:8px}.slider-pole.right{text-align:left}.reference-card{grid-template-columns:1fr}.reference-image{height:145px}.form-foot{align-items:flex-start}.save-state{max-width:120px;line-height:1.4}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.support-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.support-links a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(200,241,105,.35)}
+.support-links a:hover{border-bottom-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="shell">
+ <header class="topbar">
+  <div class="brand">BRIEF<span>/</span>IDENTITY</div>
+  <div class="top-meta"><span>Descubrimiento estratégico</span><span class="pill">Sistema adaptativo v5.2</span></div>
+ </header>
+ <div class="dossier-bar" id="dossier-bar"></div>
+ <div class="hp-trap" aria-hidden="true"><label for="hp-website">Dejar este campo en blanco</label><input id="hp-website" type="text" tabindex="-1" autocomplete="off"></div>
+ <section class="hero">
+  <div>
+   <div class="eyebrow">Proceso creativo · Estrategia e identidad de marca</div>
+   <h1>Antes de diseñar,<br><em>entendamos la marca.</em></h1>
+   <p>No necesitas saber de diseño, tipografía ni arquitectura de marca. Responde desde lo que conoces de tu proyecto con ejemplos guiados según tu sector y etapa; nuestro equipo traducirá tus respuestas en estrategia, voz y sistema visual.</p>
+  </div>
+  <aside class="hero-aside">
+   <strong>Una conversación guiada, no un examen.</strong>
+   <p>El cuestionario se adapta tanto al tipo de proyecto como a su madurez actual. Si en alguna pregunta prefieres que el estudio proponga una dirección, puedes indicarlo con un clic.</p>
+   <div class="hero-stats"><div><b>5</b> etapas</div><div><b id="hero-duration">12–18</b> min aprox.</div><div><b>1</b> expediente aislado</div></div>
+  </aside>
+ </section>
+ <div class="progress-wrap">
+  <div class="progress-top"><span id="progress-label">Etapa 1 de 5</span><strong id="progress-percent">20% del recorrido</strong></div>
+  <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+ </div>
+ <main class="workspace">
+  <nav class="steps" id="steps-nav" aria-label="Etapas del brief"></nav>
+  <section class="form-card" aria-live="polite">
+   <header class="form-head"><div><div class="kicker" id="step-kicker">ETAPA 01 / CONTEXTO</div><h2 id="step-title">Cuéntanos sobre tu proyecto</h2><p id="step-description">Identificamos el proyecto, su madurez actual, quién toma las decisiones y el alcance comercial.</p></div><div class="step-counter"><b id="step-number">01</b> / 05</div></header>
+   <div class="form-body" id="step-content"></div>
+   <footer class="form-foot"><div class="save-state" id="save-state">Expediente aislado activo</div><div class="btn-row"><button class="btn ghost" id="prev-btn" type="button">Volver</button><button class="btn primary" id="next-btn" type="button">Continuar <span aria-hidden="true">→</span></button></div></footer>
+  </section>
+ </main>
+ <footer class="footer">BRIEF / IDENTITY · Herramienta de descubrimiento estratégico de marca · Expedientes aislados <span id="support-links" class="support-links" aria-live="polite"></span></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+'use strict';
+const ALEMONT_REFERENCE_PUBLIC_URL = ''; // Solo configurar si se decide publicar una copia expresamente autorizada.
+;
+const TAB_SESSION_KEY = 'brief_identity_active_tab_v5_2';
+const STORAGE_PREFIX = 'adaptive_identity_brief_v5_2_dossier_';
+const LEGACY_INDEX_KEY = 'adaptive_identity_brief_index_v5';
+const LOCAL_DRAFT_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 días máx. para borradores abandonados en dispositivo
+const RECOMMEND_TEXT = 'No lo sé aún — prefiero recomendación estratégica del estudio.';
+const SESSION_OPENED_AT = Date.now();
+
+// CONFIGURACIÓN LEGAL Y RESPONSABLE DEL TRATAMIENTO (obligatoria antes de producción)
+const PRIVACY_CONFIG = {
+  controllerName: '', // Ej.: 'Nombre Legal del Estudio o Persona Responsable'
+  contactEmail: '',   // Ej.: 'privacidad@estudio.com' (correo real y operativo)
+  policyUrl: '',      // Ej.: 'https://estudio.com/politica-de-privacidad'
+  noticeVersion: '2026-12-v5.2.2',
+  retentionPeriod: 'Definir y publicar según la política de retención aprobada por el responsable del tratamiento'
+};
+
+// CONFIGURACIÓN DE RECEPCIÓN CENTRAL (Edge Function + Cloudflare Turnstile + Supabase Storage privado)
+const CLOUD_CONFIG = {
+  supabaseUrl: 'https://TU-PROYECTO.supabase.co',
+  supabaseAnonKey: 'TU_CLAVE_PUBLICABLE_O_ANON',
+  createSubmissionEndpoint: 'https://TU-PROYECTO.supabase.co/functions/v1/create-brief-submission',
+  turnstileSiteKey: 'TU_CLOUDFLARE_TURNSTILE_SITE_KEY',
+  notifyEndpoint: 'https://TU-PROYECTO.supabase.co/functions/v1/notify-brief-submission',
+  bucket: 'brief-assets'
+};
+// Contactos opcionales: se muestran únicamente cuando el estudio los configure.
+const SUPPORT_CONFIG = {
+  email: '',          // Correo de soporte real; puede coincidir con PRIVACY_CONFIG.contactEmail.
+  whatsappE164: ''    // Número internacional solo dígitos, p. ej. 573001234567.
+};
+let cloudClient = null;
+let submissionInFlight = false;
+let turnstileWidgetId = null;
+let turnstileToken = '';
+let turnstileLoadPromise = null;
+
+function cloudIsConfigured(){
+  return /^https:\/\//.test(CLOUD_CONFIG.supabaseUrl) &&
+    !CLOUD_CONFIG.supabaseUrl.includes('TU-PROYECTO') &&
+    CLOUD_CONFIG.supabaseAnonKey &&
+    !CLOUD_CONFIG.supabaseAnonKey.includes('TU_CLAVE') &&
+    /^https:\/\//.test(CLOUD_CONFIG.createSubmissionEndpoint) &&
+    !CLOUD_CONFIG.createSubmissionEndpoint.includes('TU-PROYECTO');
+}
+function turnstileIsConfigured(){
+  return Boolean(
+    CLOUD_CONFIG.turnstileSiteKey &&
+    !CLOUD_CONFIG.turnstileSiteKey.includes('TU_CLOUDFLARE')
+  );
+}
+function notificationIsConfigured(){
+  return /^https:\/\//.test(CLOUD_CONFIG.notifyEndpoint) &&
+    !CLOUD_CONFIG.notifyEndpoint.includes('TU-PROYECTO');
+}
+function privacyIsConfigured(){
+  const nameOk = PRIVACY_CONFIG.controllerName.trim().length >= 3;
+  const email = PRIVACY_CONFIG.contactEmail.trim().toLowerCase();
+  const emailOk = isValidEmail(email) && !/(tudominio\.com|ejemplo\.com|example\.com)$/.test(email);
+  const policyOk = /^https:\/\//.test(PRIVACY_CONFIG.policyUrl.trim());
+  const retention = String(PRIVACY_CONFIG.retentionPeriod || '').trim();
+  const retentionOk = retention.length >= 5 && !/(definir|pendiente|por definir|todo por definir)/i.test(retention);
+  return nameOk && emailOk && policyOk && retentionOk;
+}
+function loadTurnstileScript(){
+  if(!turnstileIsConfigured() || !cloudIsConfigured()) return Promise.resolve(false);
+  if(window.turnstile?.render) return Promise.resolve(true);
+  if(turnstileLoadPromise) return turnstileLoadPromise;
+  turnstileLoadPromise = new Promise(resolve=>{
+    const s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    s.async = true;
+    s.defer = true;
+    s.onload = () => resolve(Boolean(window.turnstile?.render));
+    s.onerror = () => resolve(false);
+    document.head.appendChild(s);
+  });
+  return turnstileLoadPromise;
+}
+async function mountTurnstileIfNeeded(){
+  if(currentStep !== 4 || isSubmitted() || state.submission?.recordCreated || !cloudIsConfigured() || !turnstileIsConfigured()) return;
+  const container = $('turnstile-container');
+  if(!container) return;
+  const ready = await loadTurnstileScript();
+  if(!ready || !$('turnstile-container')) return;
+  if(turnstileWidgetId !== null){
+    try{ window.turnstile.remove(turnstileWidgetId); }catch(e){}
+    turnstileWidgetId = null;
+  }
+  turnstileToken = '';
+  turnstileWidgetId = window.turnstile.render(container, {
+    sitekey: CLOUD_CONFIG.turnstileSiteKey,
+    action: 'brief_submit',
+    theme: 'dark',
+    callback: tok => { turnstileToken = String(tok || ''); },
+    'expired-callback': () => { turnstileToken = ''; },
+    'error-callback': () => { turnstileToken = ''; }
+  });
+}
+function resetTurnstile(){
+  turnstileToken = '';
+  if(turnstileWidgetId !== null && window.turnstile?.reset){
+    try{ window.turnstile.reset(turnstileWidgetId); }catch(e){}
+  }
+}
+function getCloudClient(){
+  if(!cloudIsConfigured()) throw new Error('La recepción central todavía no está configurada. El estudio debe completar la URL y la clave publicable de Supabase con RLS activo.');
+  if(!window.supabase?.createClient) throw new Error('No se pudo cargar el cliente de conexión. Comprueba tu conexión a internet y vuelve a intentarlo.');
+  if(!cloudClient) cloudClient=window.supabase.createClient(CLOUD_CONFIG.supabaseUrl,CLOUD_CONFIG.supabaseAnonKey,{auth:{persistSession:false,autoRefreshToken:false}});
+  return cloudClient;
+}
+
+function generateId(prefix='exp'){
+ if(typeof crypto!=='undefined'&&crypto.randomUUID)return `${prefix}_${crypto.randomUUID()}`;
+ if(typeof crypto!=='undefined'&&crypto.getRandomValues){
+  const bytes=new Uint8Array(16);crypto.getRandomValues(bytes);
+  return `${prefix}_${Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('')}`;
+ }
+ throw new Error('Se requiere un contexto seguro HTTPS y Web Crypto para crear un expediente.');
+}
+
+function generateSecretToken(){
+ if(typeof crypto==='undefined'||!crypto.getRandomValues)throw new Error('Se requiere Web Crypto para generar una credencial segura.');
+ const bytes=new Uint8Array(32);
+ crypto.getRandomValues(bytes);
+ return 'tok_'+Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
+}
+
+async function sha256Hex(text){
+ const data=new TextEncoder().encode(String(text));
+ if(typeof crypto!=='undefined'&&crypto.subtle){
+  const hashBuffer=await crypto.subtle.digest('SHA-256',data);
+  return Array.from(new Uint8Array(hashBuffer),b=>b.toString(16).padStart(2,'0')).join('');
+ }
+ throw new Error('Este navegador no soporta cifrado WebCrypto (SHA-256) requerido para el envío seguro. Usa un navegador moderno o descarga el expediente ZIP.');
+}
+
+const DEFAULT_STATE = {
+ dossierId:'',
+ tabResumeToken:'',
+ updatedAt:'',
+ submission:{
+  id:null,
+  secretToken:null,
+  status:'draft', // 'draft' | 'submitting' | 'partial' | 'submitted'
+  recordCreated:false,
+  uploadedFiles:{},
+  submittedAt:null
+ },
+ meta:{
+  projectName:'',
+  nameStatus:'Nombre definitivo',
+  nameCandidates:'',
+  namingFeeling:'',
+  namingLanguage:'Español / Internacional',
+  namingWords:'',
+  nameStory:'',
+  projectType:'',
+  stage:'',
+  architecture:'Una sola marca principal',
+  architecturePriority:'Que todo gire alrededor de la marca principal',
+  portfolioList:'',
+  futureExpansion:'',
+  location:'',
+  website:'',
+  contact:'',
+  email:''
+ },
+ attachments:[],
+ common:{
+  summary:'',
+  originStory:'',
+  founderBackground:'',
+  enemy:'',
+  coreBelief:'',
+  mission:'',
+  values:[],
+  audience:'',
+  audienceDemographics:'',
+  audienceProblem:'',
+  audienceLanguage:'',
+  secondaryAudiences:'',
+  notFor:'',
+  keyBenefit:'',
+  difference:'',
+  proofPoints:'',
+  competitors:'',
+  currentPerception:'',
+  categoryCliches:'',
+  refuseToBe:'',
+  vision:'',
+  rebrandTrigger:'',
+  auditWorking:'',
+  auditBroken:'',
+  stakeholders:'',
+  decisionMakers:'Solo yo tomo la decisión',
+  decisionNotes:'',
+  budgetRange:'Prefiero una cotización orientativa según el alcance',
+  personality:[],
+  sliders:{energy:3,formality:3,didactic:3,positioning:3,innovation:3,boldness:3},
+  voiceAdmires:'',
+  manifestoTone:'Convicción serena (claro, firme, filosófico)',
+  tagline:'',
+  taglineFeedback:'',
+  customerTerm:'',
+  vocabularyUse:'',
+  vocabularyAvoid:'',
+  brandExperience:'',
+  markType:'Recomendación estratégica del estudio',
+  markNeeds:[],
+  markConstruction:'',
+  symbolsInclude:'',
+  symbolsAvoid:'',
+  existingFidelity:'',
+  styles:[],
+  avoid:'',
+  palette:'open',
+  colors:'',
+  colorsAvoid:'',
+  surfaceMode:'',
+  typographyDir:'',
+  imageryStyle:'',
+  iconographyStyle:'',
+  existing:'',
+  references:'',
+  uses:[],
+  activeChannels:[],
+  scope:[],
+  guidelinesAudience:'Todo el equipo y diseñadores',
+  guidelinesFormat:'Manual completo detallado',
+  packagingType:'',
+  packagingFinish:'',
+  packagingSustainability:'',
+  packagingLegal:'',
+  deadline:'',
+  deadlineType:'Fecha objetivo flexible',
+  launchAudience:'',
+  businessGoal12m:'',
+  successMetric:'',
+  partnerships:'',
+  constraints:'',
+  notes:'',
+  privacyConsent:false,
+  privacyNoticeVersion:PRIVACY_CONFIG.noticeVersion,
+  privacyAcceptedAt:''
+ },
+ specific:{
+  artist:{role:[],genres:[],influences:'',position:[],soundAtmosphere:'',logoFidelity:''},
+  business:{sector:'',market:'',businessModel:'',buyingCommittee:'',salesCycle:'',positioning:[],customerPromise:''},
+  tech:{kind:'',stage:'',platforms:[],coreExperience:'',innovation:'',asoKeywords:''},
+  personal:{profession:'',focus:'',pov:'',contentFormat:[],publicPresence:[],boundaries:''},
+  product:{category:'',purchaseModel:'',priceTier:'',benefit:'',channel:[],differentiator:''}
+ }
+};
+
+const NAME_STATUS_OPTIONS=[
+ {value:'Nombre definitivo',title:'Ya tengo el nombre definitivo',desc:'Está decidido y listo para construir su identidad.'},
+ {value:'Nombre provisional (necesita naming)',title:'Es un nombre provisional / Necesito ideas',desc:'Quiero que el estudio proponga nombres con sustento estratégico.'},
+ {value:'Evaluando opciones de nombre',title:'Tengo varias opciones y quiero elegir',desc:'Tengo 2 a 5 nombres candidatos y necesito criterio profesional para decidir.'}
+];
+
+const PROJECT_STAGES=[
+ {value:'Nueva marca (desde cero)',title:'Comienza desde cero',desc:'Proyecto nuevo o idea antes de lanzarse al público. Necesita bases y primera identidad.'},
+ {value:'Marca temprana en validación',title:'Ya está en marcha, pero improvisada',desc:'Ya opera o publica, pero necesita ordenar su imagen y mensaje para verse profesional.'},
+ {value:'Marca en crecimiento',title:'En crecimiento y expansión',desc:'Ya tiene tracción y necesita escalar a nuevos productos, eventos, líneas o mercados.'},
+ {value:'Rebranding o evolución',title:'Evolución o cambio de rumbo',desc:'La marca ya tiene recorrido, pero su imagen actual quedó corta o cambió de público.'}
+];
+
+const DECISION_MAKER_OPTIONS=[
+ {value:'Solo yo tomo la decisión',title:'Solo yo',desc:'Soy quien aprueba directamente la estrategia y el diseño.'},
+ {value:'Con mi socio/a o cofundador/a',title:'Con mi socio/a o cofundador/a',desc:'Decidimos entre 2 o 3 personas clave.'},
+ {value:'Equipo directivo o gerencia',title:'Gerencia o equipo directivo',desc:'Requiere validación con dirección o líderes de área.'},
+ {value:'Varios socios / comité',title:'Comité o varios involucrados',desc:'Participan varias personas o áreas en la aprobación.'}
+];
+
+const BUDGET_RANGE_OPTIONS=[
+ {value:'Prefiero una cotización orientativa según el alcance',title:'Necesito cotización orientativa',desc:'Quiero que el estudio dimensione la inversión según lo que necesito.'},
+ {value:'Esencial · Punto de partida',title:'Esencial · Punto de partida',desc:'Enfocado en resolver lo indispensable para salir con buena base.'},
+ {value:'Intermedio · Identidad completa',title:'Intermedio · Identidad completa',desc:'Estrategia, identidad visual, voz y piezas principales bien resueltas.'},
+ {value:'Integral · Estrategia, identidad y despliegue',title:'Integral · Proyecto completo',desc:'Desarrollo profundo, múltiples aplicaciones, manual y acompañamiento.'}
+];
+
+const DEADLINE_TYPE_OPTIONS=[
+ {value:'Fecha fija inamovible (evento, lanzamiento o apertura)',title:'Fecha fija inamovible',desc:'Hay un evento, apertura o lanzamiento que no puede moverse.'},
+ {value:'Fecha objetivo flexible',title:'Fecha objetivo flexible',desc:'Tenemos una meta estimada, pero priorizamos hacerlo bien.'},
+ {value:'Sin fecha límite definida todavía',title:'Sin fecha definida aún',desc:'Estamos planificando tiempos con calma.'}
+];
+
+const ARCHITECTURE_MODELS=[
+ {value:'Una sola marca principal',title:'Una sola marca principal',desc:'Todo el proyecto vive bajo una misma identidad (ej. un artista, estudio o producto único).'},
+ {value:'Branded House (Marca madre + líneas)',title:'Marca principal con varias líneas o eventos',desc:'Una marca madre que agrupa sub-líneas, fiestas o productos (ej. Google, Virgin).'},
+ {value:'Endorsed Brand (Marca avalada)',title:'Líneas con nombre propio respaldadas',desc:'Sub-marcas con personalidad propia avaladas por la marca principal.'},
+ {value:'House of Brands (Portafolio independiente)',title:'Marcas independientes entre sí',desc:'Proyectos separados para públicos distintos sin compartir imagen.'},
+ {value:'No lo sé aún · Que el estudio recomiende',title:'No lo sé aún · Recomiéndenmelo',desc:'El estudio propondrá la mejor estructura según mis planes.'}
+];
+
+const CORE_VALUES_LIST=[
+ 'Autenticidad','Calidad / Oficio','Innovación','Transparencia','Cercanía','Libertad',
+ 'Precisión','Sostenibilidad','Comunidad','Audacia','Simplicidad','Excelencia',
+ 'Confiabilidad','Cultura / Arte','Velocidad / Agilidad','Impacto social'
+];
+
+const MANIFESTO_TONE_OPTIONS=[
+ {value:'Grito de guerra (audaz, urgente, combativo)',title:'Directo y combativo',desc:'Con fuerza, urgencia y postura firme frente a lo convencional.'},
+ {value:'Carta de amor (cálido, cercano, humano)',title:'Cercano y humano',desc:'Cálido, honesto y escrito de tú a tú para conectar emocionalmente.'},
+ {value:'Convicción serena (claro, firme, filosófico)',title:'Sereno y con autoridad',desc:'Claro, editorial y seguro sin necesidad de levantar la voz.'},
+ {value:'Provocación (disruptivo, desafía lo establecido)',title:'Disruptivo y provocador',desc:'Cuestiona las reglas de la industria y rompe esquemas.'},
+ {value:'No lo sé aún · Que el estudio lo defina',title:'Que el estudio lo proponga',desc:'Definiremos el tono narrativo según la estrategia.'}
+];
+
+const MARK_TYPES=[
+ {
+  value:'Recomendación estratégica del estudio',
+  title:'Dejarlo en manos del estudio (Recomendado)',
+  desc:'No tienes que decidirlo tú: analizaremos tus usos para recomendar la solución gráfica ideal.',
+  example:'Recomendado para una decisión 100% estratégica',
+  svg:'<svg width="110" height="28" viewBox="0 0 110 28" fill="none"><rect x="4" y="6" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="34" cy="14" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M52 21L60 7L68 21H52Z" stroke="currentColor" stroke-width="1.6"/><line x1="78" y1="14" x2="104" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+ },
+ {
+  value:'Logotipo (Solo tipografía)',
+  title:'Solo el nombre con letra o firma única',
+  desc:'El nombre escrito con una tipografía diseñada o intervenida con mucha personalidad, sin dibujo aparte.',
+  example:'Estilo Zara, Sony, Google, Coca-Cola',
+  svg:'<svg width="120" height="28" viewBox="0 0 120 28" fill="none"><text x="60" y="19" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif" font-weight="800" font-size="14" letter-spacing="3">MARCA</text></svg>'
+ },
+ {
+  value:'Imagotipo (Símbolo + Texto independientes)',
+  title:'Un símbolo + el nombre (juntos o separados)',
+  desc:'Un icono propio acompañado del nombre, pensado para funcionar juntos o usar el icono solo en avatares.',
+  example:'Estilo Spotify, Adidas, Lacoste, Puma',
+  svg:'<svg width="136" height="28" viewBox="0 0 136 28" fill="none"><circle cx="24" cy="14" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M20 14L23 17L29 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="79" y="18" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif" font-weight="800" font-size="12" letter-spacing="2">MARCA</text></svg>'
+ },
+ {
+  value:'Isologo (Símbolo y Texto fundidos)',
+  title:'Un sello o emblema todo en uno',
+  desc:'El nombre y la forma gráfica están integrados en una sola insignia compacta e indivisible.',
+  example:'Estilo Burger King, Harley-Davidson, Starbucks',
+  svg:'<svg width="120" height="28" viewBox="0 0 120 28" fill="none"><rect x="18" y="4" width="84" height="20" rx="10" stroke="currentColor" stroke-width="1.8"/><text x="60" y="18" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif" font-weight="800" font-size="11" letter-spacing="2">MARCA</text></svg>'
+ },
+ {
+  value:'Isotipo (Solo símbolo / icono)',
+  title:'Un símbolo icónico sin necesidad de texto',
+  desc:'Una figura o signo visual tan distintivo que identifica la marca por sí solo.',
+  example:'Estilo Nike, Apple, Shell, PlayStation',
+  svg:'<svg width="80" height="28" viewBox="0 0 80 28" fill="none"><polygon points="40,4 54,14 40,24 26,14" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="14" r="3" fill="currentColor"/></svg>'
+ },
+ {
+  value:'Monograma / Lettermark (Iniciales)',
+  title:'Iniciales o siglas sintetizadas',
+  desc:'Un signo construido a partir de las iniciales del nombre de la marca.',
+  example:'Estilo HBO, Louis Vuitton, IBM, NASA',
+  svg:'<svg width="90" height="28" viewBox="0 0 90 28" fill="none"><rect x="27" y="4" width="36" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><text x="45" y="18" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif" font-weight="900" font-size="12" letter-spacing="1.5">AB</text></svg>'
+ }
+];
+
+const MARK_NEEDS_OPTIONS=[
+ 'Un icono cuadrado o redondo para foto de perfil y app',
+ 'Una versión horizontal para web, encabezados y firmas',
+ 'Una versión vertical o apilada para portadas, carteles y empaques',
+ 'Una versión simplificada que se lea bien en tamaños muy pequeños',
+ 'Una versión a un solo color (para bordado, sello o grabado)',
+ 'Que el estudio defina todas las versiones necesarias'
+];
+
+const MARK_CONSTRUCTION_OPTIONS=[
+ 'Líneas limpias, ordenadas y geométricas',
+ 'Formas fluidas, curvas y naturales',
+ 'Trazo expresivo, gestual o hecho a mano (pincel / firma)',
+ 'Letras elegantes con aire editorial o clásico',
+ 'Formas sólidas, contundentes y con mucho peso visual',
+ 'Abierto a la propuesta del estudio'
+];
+
+const TYPOGRAPHY_DIR_OPTIONS=[
+ 'Moderna, limpia y muy fácil de leer en pantalla',
+ 'Elegante, editorial y con aire sofisticado',
+ 'Expresiva, artística o con carácter experimental',
+ 'Técnica y precisa (estética digital / industrial)',
+ 'Cercana, manuscrita o con toque artesanal',
+ 'Que el estudio proponga la mejor combinación'
+];
+
+const IMAGERY_STYLE_OPTIONS=[
+ 'Fotografía real, espontánea y documental',
+ 'Fotografía limpia, cuidada y de estudio',
+ 'Arte 3D, renders o visuales digitales',
+ 'Ilustración personalizada o gráfica vectorial',
+ 'Collage, texturas analógicas o mezcla de medios',
+ 'Protagonismo del texto y el diseño (poca fotografía)'
+];
+
+const ICONOGRAPHY_STYLE_OPTIONS=[
+ 'Iconos minimalistas de línea fina',
+ 'Iconos sólidos y de alto contraste',
+ 'Símbolos ilustrados con personalidad propia',
+ 'Sellos, etiquetas o insignias técnicas',
+ 'Prefiero que el estudio lo defina'
+];
+
+const SURFACE_MODE_OPTIONS=[
+ 'Oscuro / Nocturno (fondos negros o grafito, alto contraste)',
+ 'Claro / Luminoso (fondos blancos o crema, aire limpio)',
+ 'Neutro cálido (tonos arena, piedra, papel natural)',
+ 'Vibrante / Alto impacto (color protagonista y enérgico)',
+ 'Abierto a propuesta del estudio'
+];
+
+const ACTIVE_CHANNELS_OPTIONS=[
+ 'Sitio web / Tienda online propia',
+ 'Instagram / TikTok / Reels',
+ 'LinkedIn / X (Twitter)',
+ 'YouTube / Podcast / Streaming',
+ 'Spotify / SoundCloud / Beatport',
+ 'WhatsApp Business / Correo electrónico',
+ 'App Store / Google Play',
+ 'Punto físico / Eventos / Retail'
+];
+
+const PERSONALITY_SLIDERS=[
+ {key:'energy',left:'Juguetón y expresivo',right:'Serio y sobrio'},
+ {key:'formality',left:'Cercano y cotidiano',right:'Formal e institucional'},
+ {key:'didactic',left:'Simple y directo',right:'Técnico y especializado'},
+ {key:'positioning',left:'Accesible y abierto',right:'Exclusivo y selecto'},
+ {key:'innovation',left:'Clásico y atemporal',right:'Experimental y disruptivo'},
+ {key:'boldness',left:'Sutil y contenido',right:'Audaz y provocador'}
+];
+
+const SCOPE_OPTIONS=[
+ 'Estrategia y posicionamiento de marca',
+ 'Propuesta o validación de nombre',
+ 'Identidad visual completa (logo, colores y tipografías)',
+ 'Tono de voz, lema y mensajes clave',
+ 'Historia de marca y manifiesto',
+ 'Plantillas y piezas para redes o lanzamientos',
+ 'Empaque, etiquetas o material impreso',
+ 'Guía o manual de uso de marca',
+ 'Necesito recomendación del estudio'
+];
+
+const PROJECT_TYPES=[
+ {id:'artist',icon:'♫',title:'Artista o proyecto musical',desc:'DJ, productor, banda, sello, colectivo o proyecto escénico.'},
+ {id:'business',icon:'▦',title:'Empresa o negocio',desc:'Empresa, comercio, estudio, organización o emprendimiento.'},
+ {id:'tech',icon:'⌘',title:'Producto tecnológico o app',desc:'Aplicación, plataforma, software, IA o servicio digital.'},
+ {id:'personal',icon:'✳',title:'Marca personal',desc:'Profesional, creador, especialista, consultor o figura pública.'},
+ {id:'product',icon:'◈',title:'Producto o servicio',desc:'Producto físico, línea comercial o servicio específico.'}
+];
+
+const STEP_META=[
+ {kicker:'ETAPA 01 / CONTEXTO Y ETAPA',title:'Cuéntanos sobre tu proyecto',description:'Identificamos el tipo de proyecto, su momento actual, quién toma las decisiones y el marco de inversión.'},
+ {kicker:'ETAPA 02 / ESENCIA Y PÚBLICO',title:'Entendamos qué te hace diferente',description:'Conversamos sobre el origen del proyecto, las personas a las que quieres llegar y qué te distingue.'},
+ {kicker:'ETAPA 03 / PERSONALIDAD Y ESTILO',title:'Definamos cómo suena y cómo se ve',description:'No tienes que diseñar nada: cuéntanos qué carácter, referencias y sensaciones representan tu marca.'},
+ {kicker:'ETAPA 04 / USOS Y LANZAMIENTO',title:'Pensemos en el mundo real',description:'Definimos dónde vivirá la marca, qué materiales priorizar y cuándo necesitas tenerla lista.'},
+ {kicker:'ETAPA 05 / REVISIÓN Y ENVÍO',title:'Revisa y envía tu expediente',description:'Comprueba que no falte nada importante y comparte tu brief de forma segura con el equipo.'}
+];
+
+const USES={
+ artist:['Flyers, carteles y line-ups','Perfiles de Spotify, SoundCloud, Beatport y redes','Portadas de sencillos, EP o álbumes','Visuales en vivo y pantallas LED','Presskit, booking y dossier profesional','Merchandising: camisetas, gorras y stickers','Web o página oficial'],
+ business:['Fachada, letreros y señalización','Sitio web y presencia digital','Redes sociales y publicidad','Papelería, cotizaciones y documentos','Empaques, etiquetas o bolsas','Uniformes y vehículos','Presentaciones comerciales'],
+ tech:['Icono de aplicación y favicon','Interfaz de producto (UI)','Sitio web y página de lanzamiento','Paneles, dashboards y producto digital','Presentaciones para clientes o inversión','Redes sociales y campañas','Documentación y materiales de soporte'],
+ personal:['Foto de perfil y redes sociales','Portafolio o sitio web','Presentaciones, conferencias y talleres','Firma de correo y documentos','Publicaciones, prensa y entrevistas','Productos, cursos o comunidad','Material audiovisual'],
+ product:['Empaque, etiqueta o envase','Tienda online y ficha de producto','Punto de venta y material comercial','Catálogos y fichas técnicas','Publicidad y redes sociales','Instructivos y documentación','Ferias, exhibiciones y distribuidores']
+};
+
+const TYPE_LABEL={artist:'Artista o proyecto musical',business:'Empresa o negocio',tech:'Producto tecnológico o aplicación',personal:'Marca personal',product:'Producto o servicio'};
+
+const ALLOWED_MIME_TYPES=new Set([
+ 'image/jpeg','image/png','image/webp','image/gif','image/svg+xml',
+ 'application/pdf','text/plain','application/zip','application/x-zip-compressed',
+ 'application/postscript','image/vnd.adobe.photoshop',
+ 'application/msword','application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+ 'application/vnd.ms-powerpoint','application/vnd.openxmlformats-officedocument.presentationml.presentation'
+]);
+
+const EXT_TO_MIME={
+ jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',gif:'image/gif',svg:'image/svg+xml',
+ pdf:'application/pdf',txt:'text/plain',zip:'application/zip',
+ ai:'application/postscript',eps:'application/postscript',psd:'image/vnd.adobe.photoshop',
+ doc:'application/msword',docx:'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+ ppt:'application/vnd.ms-powerpoint',pptx:'application/vnd.openxmlformats-officedocument.presentationml.presentation'
+};
+
+function resolveValidatedMime(file){
+ const ext=(String(file.name||'').split('.').pop()||'').toLowerCase();
+ const byExt=EXT_TO_MIME[ext]||'';
+ const rawType=(file.type||'').toLowerCase().trim();
+ if(rawType&&ALLOWED_MIME_TYPES.has(rawType))return rawType;
+ if((!rawType||rawType==='application/octet-stream')&&byExt)return byExt;
+ return '';
+}
+
+function isValidEmail(email){
+ const v=String(email||'').trim();
+ if(!v||v.length>254)return false;
+ return /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)+$/.test(v);
+}
+
+const CONTEXT_EXAMPLES={
+ summary:{
+  artist:'Ej.: Proyecto de techno melódico e industrial enfocado en sets largos de club y lanzamientos propios con atmósfera nocturna.',
+  business:'Ej.: Estudio de arquitectura sostenible en Medellín que diseña y remodela espacios comerciales y viviendas.',
+  tech:'Ej.: Plataforma web que ayuda a pequeños comercios a automatizar sus cobros y recordatorios por WhatsApp.',
+  personal:'Ej.: Consultora financiera que enseña a emprendedores creativos a ordenar sus precios y rentabilidad.',
+  product:'Ej.: Línea de café de especialidad cultivado en Antioquia con suscripción mensual a domicilio.'
+ },
+ originStory:{
+  artist:'Ej.: Empecé produciendo tracks propios porque sentía que en la escena local faltaba una propuesta más cruda y emocional.',
+  business:'Ej.: Fundamos la empresa tras notar que los clientes recibían presupuestos poco claros y plazos incumplidos.',
+  tech:'Ej.: Nació al ver cuánto tiempo perdían los equipos pequeños usando cinco herramientas distintas para coordinarse.',
+  personal:'Ej.: Después de liderar proyectos durante años, decidí compartir mi metodología de forma cercana y directa.',
+  product:'Ej.: Creamos el producto porque las opciones actuales tenían demasiados químicos y empaques desechables.'
+ },
+ enemy:{
+  artist:'Ej.: Rechazamos las fiestas genéricas sin curaduría musical ni identidad visual propia.',
+  business:'Ej.: Rechazamos las promesas infladas, la letra pequeña y el trato frío de las grandes corporaciones.',
+  tech:'Ej.: Rechazamos el software complejo que requiere meses de capacitación para hacer tareas simples.',
+  personal:'Ej.: Rechazamos el humo motivacional y los consejos teóricos que no funcionan en la vida real.',
+  product:'Ej.: Rechazamos los productos descartables y las etiquetas llenas de ingredientes artificiales.'
+ },
+ coreBelief:{
+  artist:'Ej.: Creemos que la pista de baile es un espacio ritual donde el sonido y la estética deben contar una misma historia.',
+  business:'Ej.: Creemos que un buen diseño arquitectónico mejora directamente el bienestar y la productividad diaria.',
+  tech:'Ej.: Creemos que la tecnología debe ahorrar horas de trabajo silenciosamente, sin estorbar al usuario.',
+  personal:'Ej.: Creemos que cualquier profesional puede comunicar con claridad si deja de imitar a los demás.',
+  product:'Ej.: Creemos que los objetos cotidianos deben durar años y respetar el entorno.'
+ },
+ audience:{
+  artist:'Ej.: Oyentes de 22 a 38 años habituales de clubes underground, amantes del vinilo, la cultura electrónica y el diseño.',
+  business:'Ej.: Fundadores de empresas de 5 a 50 empleados en Colombia que buscan profesionalizar su operación.',
+  tech:'Ej.: Equipos digitales y creadores de contenido de 25 a 45 años que valoran la rapidez y la simplicidad.',
+  personal:'Ej.: Directivos y dueños de negocio que necesitan tomar decisiones estratégicas sin rodeos.',
+  product:'Ej.: Personas urbanas de 25 a 45 años que valoran el origen local, el diseño cuidado y la calidad.'
+ },
+ audienceLanguage:{
+  artist:'Ej.: "Quiero un set que me haga viajar", "busco un sonido oscuro pero elegante", "algo con identidad real".',
+  business:'Ej.: "Necesito alguien que cumpla tiempos", "no quiero sorpresas en la factura", "busco un aliado confiable".',
+  tech:'Ej.: "No tengo tiempo para configurar esto", "quiero verlo todo en un solo lugar", "que funcione desde el celular".',
+  personal:'Ej.: "Necesito aterrizar mis ideas", "quiero saber por dónde empezar", "busco claridad práctica".',
+  product:'Ej.: "Se nota la calidad desde que abres la caja", "por fin algo que no parece industrial".'
+ },
+ difference:{
+  artist:'Ej.: Curaduría sonora 100% propia, narrativa visual coherente en cada release y puesta en escena inmersiva.',
+  business:'Ej.: Acompañamiento directo de los fundadores, tiempos garantizados y procesos transparentes de inicio a fin.',
+  tech:'Ej.: Configuración en menos de 5 minutos sin código y soporte humano real en español.',
+  personal:'Ej.: Experiencia práctica comprobada en campo combinada con explicaciones visuales fáciles de aplicar.',
+  product:'Ej.: Producción en lotes pequeños con trazabilidad completa de origen y empaque reutilizable.'
+ },
+ competitors:{
+  artist:'Ej.: Sellos como Afterlife, Drumcode o artistas locales de referencia en la escena electrónica.',
+  business:'Ej.: Estudios locales del sector y firmas tradicionales con las que solemos competir en licitaciones.',
+  tech:'Ej.: Notion, Trello, HubSpot o soluciones locales similares en Latinoamérica.',
+  personal:'Ej.: Referentes reconocidos en LinkedIn, podcasts o autores del mismo nicho.',
+  product:'Ej.: Marcas artesanales independientes y marcas líderes que se venden en tiendas especializadas.'
+ }
+};
+
+function getExample(fieldKey){
+ const t=state.meta.projectType||'business';
+ return CONTEXT_EXAMPLES[fieldKey]?.[t]||CONTEXT_EXAMPLES[fieldKey]?.business||'';
+}
+
+let activeDossierId = '';
+let state = clone(DEFAULT_STATE);
+let currentStep = 0;
+const assetFiles = new Map();
+const assetUrls = new Map();
+const TAB_CHANNEL_NAME = 'brief_identity_tab_session_v5_2_1';
+let tabSessionChannel = null;
+const tabProbeReplies = new Set();
+try{
+ tabSessionChannel = typeof BroadcastChannel!=='undefined' ? new BroadcastChannel(TAB_CHANNEL_NAME) : null;
+ if(tabSessionChannel){
+  tabSessionChannel.onmessage = event => {
+   const msg=event.data||{};
+   if(msg.type==='probe' && msg.id===activeDossierId && msg.token===state.tabResumeToken && activeDossierId){
+    tabSessionChannel.postMessage({type:'active',id:msg.id,nonce:msg.nonce});
+   }else if(msg.type==='active' && typeof msg.nonce==='string'){
+    tabProbeReplies.add(msg.nonce);
+   }
+  };
+ }
+}catch(e){tabSessionChannel=null;}
+const ASSET_DB = 'brief_identity_asset_store_v2';
+const ASSET_STORE = 'files';
+const MAX_ASSET_FILES = 12;
+const MAX_ASSET_FILE_SIZE = 20*1024*1024;
+const MAX_ASSET_TOTAL_SIZE = 90*1024*1024;
+let assetDbPromise = null;
+let assetRestorePromise = Promise.resolve();
+
+const $=id=>document.getElementById(id);
+
+function storageKeyFor(id){return STORAGE_PREFIX+id;}
+function readTabSession(){
+ try{
+  const raw=sessionStorage.getItem(TAB_SESSION_KEY);
+  if(!raw)return null;
+  const parsed=JSON.parse(raw);
+  if(parsed&&typeof parsed.id==='string'&&typeof parsed.token==='string'&&parsed.id.startsWith('exp_')&&parsed.token.length>=16){
+   return {id:parsed.id,token:parsed.token,submissionSecret:typeof parsed.submissionSecret==='string'?parsed.submissionSecret:''};
+  }
+ }catch(e){}
+ return null;
+}
+function writeTabSession(id,token,submissionSecret=''){
+ try{sessionStorage.setItem(TAB_SESSION_KEY,JSON.stringify({id,token,submissionSecret}));}catch(e){}
+}
+function clearTabSession(){
+ try{sessionStorage.removeItem(TAB_SESSION_KEY);}catch(e){}
+}
+function cleanupExpiredLocalDrafts(){
+ try{
+  // Limpiar índice heredado de v5/v5.1 si existía en este navegador
+  localStorage.removeItem(LEGACY_INDEX_KEY);
+  const now=Date.now();
+  const expiredIds=[];
+  for(let i=localStorage.length-1;i>=0;i--){
+   const k=localStorage.key(i);
+   if(!k||!k.startsWith(STORAGE_PREFIX))continue;
+   try{
+    const parsed=JSON.parse(localStorage.getItem(k)||'null');
+    const ts=Date.parse(parsed?.updatedAt||'');
+    if(!parsed||isNaN(ts)||(now-ts)>LOCAL_DRAFT_TTL_MS){
+     if(parsed?.dossierId)expiredIds.push(parsed.dossierId);
+     localStorage.removeItem(k);
+    }
+   }catch(e){
+    localStorage.removeItem(k);
+   }
+  }
+  if(expiredIds.length){
+   const expSet=new Set(expiredIds);
+   openAssetDB().then(db=>{
+    const tx=db.transaction(ASSET_STORE,'readwrite');
+    const store=tx.objectStore(ASSET_STORE);
+    const req=store.getAll();
+    req.onsuccess=()=>{
+     (req.result||[]).forEach(row=>{
+      if(expSet.has(row.dossierId))store.delete(row.storageKey);
+     });
+    };
+   }).catch(()=>{});
+  }
+ }catch(e){}
+}
+function loadDossierIfAuthorized(id,expectedToken,sessionSecret=''){
+ try{
+  const raw=localStorage.getItem(storageKeyFor(id));
+  if(!raw)return null;
+  const parsed=JSON.parse(raw);
+  if(!parsed||typeof parsed!=='object')return null;
+  // Migra sesiones v5.2 que guardaban el token en localStorage; nunca exige ese campo en la nueva versión.
+  if(typeof parsed.tabResumeToken==='string'&&parsed.tabResumeToken&&parsed.tabResumeToken!==expectedToken)return null;
+  const legacySecret=typeof parsed.submission?.secretToken==='string'?parsed.submission.secretToken:'';
+  const merged=mergeDeep(clone(DEFAULT_STATE),parsed);
+  merged.dossierId=id;
+  merged.tabResumeToken=expectedToken;
+  merged.submission.secretToken=sessionSecret||legacySecret||null;
+  return merged;
+ }catch(e){}
+ return null;
+}
+async function hasAnotherLiveTab(session){
+ if(!tabSessionChannel)return true; // sin canal no reanudamos: prima evitar que dos pestañas compartan expediente
+ const nonce=generateSecretToken();
+ tabProbeReplies.delete(nonce);
+ tabSessionChannel.postMessage({type:'probe',id:session.id,token:session.token,nonce});
+ await new Promise(resolve=>setTimeout(resolve,180));
+ const found=tabProbeReplies.has(nonce);
+ tabProbeReplies.delete(nonce);
+ return found;
+}
+async function initDossierSession(){
+ cleanupExpiredLocalDrafts();
+ let preset='';
+ let forceNew=false;
+ try{
+  const params=new URLSearchParams(window.location.search);
+  preset=(params.get('cliente')||params.get('preset')||params.get('case')||'').trim().toLowerCase();
+  forceNew=params.get('nuevo')==='1'||params.get('reset')==='1';
+  // Limpiar cualquier ?exp= legado de la barra de direcciones (nunca se usa como autenticación)
+  if(params.has('exp')){
+   const cleanUrl=new URL(window.location.href);
+   cleanUrl.searchParams.delete('exp');
+   window.history.replaceState({},'',cleanUrl.toString());
+  }
+ }catch(e){}
+
+ if(!forceNew){
+  const tabSess=readTabSession();
+  if(tabSess && !(await hasAnotherLiveTab(tabSess))){
+   const restored=loadDossierIfAuthorized(tabSess.id,tabSess.token,tabSess.submissionSecret);
+   if(restored){
+    const matchesPreset=preset!=='alemont'||(restored.meta.projectType==='artist'&&restored.meta.projectName.trim().toUpperCase()==='ALEMONT');
+    if(matchesPreset){
+     activeDossierId=tabSess.id;
+     state=restored;
+     save();
+     return;
+    }
+   }
+  }
+ }
+
+ createIsolatedDossier(preset==='alemont',false);
+}
+
+function createIsolatedDossier(prefillAlemont=false,shouldRender=true){
+ assetUrls.forEach(u=>URL.revokeObjectURL(u));
+ assetUrls.clear();
+ assetFiles.clear();
+ activeDossierId=generateId(prefillAlemont?'exp_alemont':'exp');
+ const resumeToken=generateSecretToken();
+ state=clone(DEFAULT_STATE);
+ state.dossierId=activeDossierId;
+ state.tabResumeToken=resumeToken;
+ if(prefillAlemont){
+  state.meta.projectName='ALEMONT';
+  state.meta.projectType='artist';
+ }
+ writeTabSession(activeDossierId,resumeToken);
+ currentStep=0;
+ turnstileToken='';
+ if(turnstileWidgetId!==null&&window.turnstile?.remove){
+  try{window.turnstile.remove(turnstileWidgetId);}catch(e){}
+  turnstileWidgetId=null;
+ }
+ save();
+ if(shouldRender)render();
+}
+
+async function purgeCurrentDossierLocal(){
+ const idToDelete=activeDossierId;
+ const items=[...(state.attachments||[])];
+ for(const a of items){
+  const u=assetUrls.get(a.id);if(u)URL.revokeObjectURL(u);
+  await deleteStoredAsset(idToDelete,a.id);
+ }
+ assetUrls.clear();
+ assetFiles.clear();
+ try{localStorage.removeItem(storageKeyFor(idToDelete))}catch(e){}
+ clearTabSession();
+ createIsolatedDossier(false,true);
+}
+
+function isAlemontProject(){
+ return state.meta.projectType==='artist'&&state.meta.projectName.trim().toUpperCase()==='ALEMONT';
+}
+function isSubmitted(){
+ return state.submission?.status==='submitted';
+}
+function getMaturityMode(){
+ const st=state.meta.stage||'';
+ if(st==='Nueva marca (desde cero)')return 'new';
+ if(st==='Marca temprana en validación')return 'early';
+ if(st==='Marca en crecimiento')return 'growth';
+ if(st==='Rebranding o evolución')return 'rebrand';
+ return 'unselected';
+}
+function needsPackagingBlock(){
+ return state.meta.projectType==='product'||
+  (state.common.uses||[]).some(u=>/empaque|etiqueta/i.test(u))||
+  (state.common.scope||[]).some(s=>/empaque|etiqueta/i.test(s));
+}
+function needsAuditBlock(){
+ const m=getMaturityMode();
+ return m==='rebrand'||m==='growth';
+}
+function needsGuidelinesBlock(){
+ return (state.common.scope||[]).some(s=>/manual|guía/i.test(s))||getMaturityMode()==='growth'||getMaturityMode()==='rebrand';
+}
+
+function openAssetDB(){
+ if(!('indexedDB' in window))return Promise.reject(new Error('IndexedDB no disponible en este navegador'));
+ if(assetDbPromise)return assetDbPromise;
+ assetDbPromise=new Promise((resolve,reject)=>{
+  const request=indexedDB.open(ASSET_DB,1);
+  request.onupgradeneeded=()=>{const db=request.result;if(!db.objectStoreNames.contains(ASSET_STORE))db.createObjectStore(ASSET_STORE,{keyPath:'storageKey'})};
+  request.onsuccess=()=>resolve(request.result);
+  request.onerror=()=>reject(request.error||new Error('No se pudo abrir el almacenamiento local de archivos'));
+ });
+ return assetDbPromise;
+}
+function assetStorageKey(dossierId,assetId){return `${dossierId}::${assetId}`;}
+async function storeAsset(dossierId,id,file){
+ try{
+  const db=await openAssetDB();
+  await new Promise((resolve,reject)=>{
+   const tx=db.transaction(ASSET_STORE,'readwrite');
+   tx.objectStore(ASSET_STORE).put({storageKey:assetStorageKey(dossierId,id),dossierId,id,blob:file});
+   tx.oncomplete=resolve;
+   tx.onerror=()=>reject(tx.error||new Error('Error al escribir en IndexedDB'));
+  });
+  return {ok:true,error:null};
+ }catch(e){
+  return {ok:false,error:e?.message||'El navegador bloqueó el guardado local del archivo.'};
+ }
+}
+async function deleteStoredAsset(dossierId,id){
+ try{
+  const db=await openAssetDB();
+  await new Promise((resolve,reject)=>{
+   const tx=db.transaction(ASSET_STORE,'readwrite');
+   tx.objectStore(ASSET_STORE).delete(assetStorageKey(dossierId,id));
+   tx.oncomplete=resolve;
+   tx.onerror=()=>reject(tx.error);
+  });
+ }catch(e){}
+}
+async function restoreStoredAssets(){
+ const currentId=activeDossierId;
+ try{
+  const db=await openAssetDB();
+  const rows=await new Promise((resolve,reject)=>{
+   const tx=db.transaction(ASSET_STORE,'readonly');
+   const req=tx.objectStore(ASSET_STORE).getAll();
+   req.onsuccess=()=>resolve(req.result||[]);
+   req.onerror=()=>reject(req.error);
+  });
+  if(currentId!==activeDossierId)return;
+  rows.filter(r=>r.dossierId===currentId).forEach(row=>assetFiles.set(row.id,row.blob));
+  let changed=false;
+  (state.attachments||[]).forEach(item=>{
+   const hasBlob=assetFiles.has(item.id);
+   if(!hasBlob&&!item.missingBlob){item.missingBlob=true;changed=true;}
+   if(hasBlob&&item.missingBlob){item.missingBlob=false;changed=true;}
+  });
+  if(changed)save();
+ }catch(e){
+  if((state.attachments||[]).length){
+   (state.attachments||[]).forEach(item=>{if(!assetFiles.has(item.id))item.missingBlob=true;});
+   save();
+  }
+ }
+}
+function assetCategoryLabel(value){return ({logo:'Logos e identidad actual',reference:'Referencias e inspiración',photo:'Fotografías e imágenes',product:'Producto, empaque o espacio',screen:'Capturas de pantalla y producto digital',document:'Manuales y documentos',other:'Otro material'})[value]||'Material de referencia'}
+function formatBytes(bytes){if(bytes<1024)return bytes+' B';if(bytes<1024*1024)return (bytes/1024).toFixed(0)+' KB';return (bytes/1024/1024).toFixed(1)+' MB'}
+function safeFilename(name){return String(name||'archivo').replace(/[\/:*?"<>|]+/g,'_').replace(/\s+/g,' ').trim()||'archivo'}
+function assetPreviewUrl(id){if(assetUrls.has(id))return assetUrls.get(id);const file=assetFiles.get(id);if(file&&file.type&&file.type.startsWith('image/')){const url=URL.createObjectURL(file);assetUrls.set(id,url);return url}return ''}
+
+function renderAssetList(){
+ const items=state.attachments||[];
+ if(!items.length)return '<div class="asset-empty">Todavía no has adjuntado archivos. Puedes continuar sin ellos.</div>';
+ return items.map(item=>{
+  const url=assetPreviewUrl(item.id);
+  const thumb=url?`<img class="asset-thumb" src="${url}" alt="Vista previa de ${esc(item.name)}">`:`<span class="asset-thumb">${esc((item.name.split('.').pop()||'FILE').slice(0,4).toUpperCase())}</span>`;
+  const missing=item.missingBlob&&!assetFiles.has(item.id);
+  const warn=item.persisted===false&&!missing;
+  const statusHtml=missing
+   ?`<small class="file-err">⚠ Archivo no disponible tras recargar. Vuelve a seleccionar el mismo archivo para reponerlo sin cambiar su declaración.</small>`
+   :(warn?`<small class="file-alert">⚠ Solo en memoria de esta pestaña (${esc(item.storageError||'sin respaldo local')}). No recargues antes de enviar o descargar ZIP.</small>`:'');
+  const rowCls=missing?'err-item':(warn?'warn-item':'');
+  return `<div class="asset-item ${rowCls}">${thumb}<div class="asset-info"><b title="${esc(item.name)}">${esc(item.name)}</b><small>${esc(assetCategoryLabel(item.category))} · ${formatBytes(item.size)}</small>${statusHtml}</div>${state.submission?.recordCreated?'':`<button type="button" class="asset-remove" data-action="remove-asset" data-id="${esc(item.id)}">Quitar</button>`}</div>`;
+ }).join('');
+}
+
+function renderAssetUploader(){
+ const items=state.attachments||[];
+ const hasStorageWarn=items.some(i=>i.persisted===false||i.missingBlob);
+ const locked=Boolean(state.submission?.recordCreated);
+ return `<div class="asset-uploader"><div class="asset-uploader-head"><div><h3>Material que ya tienes</h3><p>${locked?'El expediente ya está registrado. La lista no se puede ampliar ni reducir; puedes reponer únicamente un archivo faltante con el mismo nombre, tamaño y formato declarados.':'Adjunta logos anteriores, bocetos, fotos, referencias, empaques, capturas de tu app o presentaciones. No necesitas tenerlo todo.'}</p></div><span class="pill">${locked?'Reparación restringida':'Opcional'}</span></div>
+ <label class="field-label" for="asset-category">¿Qué tipo de material vas a compartir?</label><select id="asset-category" class="select-input asset-category"><option value="logo">Logos e identidad actual</option><option value="reference">Referencias e inspiración</option><option value="photo">Fotografías e imágenes</option><option value="product">Producto, empaque o espacio</option><option value="screen">Capturas de pantalla y producto digital</option><option value="document">Manuales y documentos</option><option value="other">Otro material</option></select>
+ <label class="asset-drop" for="asset-files"><span aria-hidden="true" style="font-size:22px;color:var(--accent)">＋</span><span><strong>Seleccionar archivos o fotografías</strong><small>JPG, PNG, WEBP, GIF, SVG, PDF, AI, EPS, PSD, Office, TXT o ZIP.<br>Máximo ${MAX_ASSET_FILES} archivos · ${MAX_ASSET_FILE_SIZE/1024/1024} MB por archivo (90 MB total).</small></span><input id="asset-files" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.gif,.svg,.pdf,.ai,.eps,.psd,.doc,.docx,.ppt,.pptx,.txt,.zip"></label>
+ <div class="asset-list" id="asset-list">${renderAssetList()}</div>
+ ${hasStorageWarn?'<div class="storage-alert">Aviso de almacenamiento: uno o más archivos no pudieron respaldarse en el almacenamiento persistente de este navegador. Evita cerrar o recargar esta pestaña hasta descargar tu expediente ZIP o completar el envío.</div>':''}
+ <p class="asset-warning">Tus archivos se vinculan exclusivamente a esta sesión privada (${esc(activeDossierId.slice(0,14))}). Al finalizar en la etapa 05 podrás enviarlos mediante conexión cifrada al repositorio privado del estudio o descargarlos en un expediente ZIP.</p></div>`;
+}
+
+function clone(x){return JSON.parse(JSON.stringify(x))}
+function mergeDeep(base,extra){for(const k of Object.keys(extra||{})){if(extra[k]&&typeof extra[k]==='object'&&!Array.isArray(extra[k])&&base[k])base[k]=mergeDeep(base[k],extra[k]);else base[k]=extra[k]}return base}
+function save(){
+ try{
+  state.dossierId=activeDossierId;
+  state.updatedAt=new Date().toISOString();
+  const persisted=clone(state);
+  // El token portador permanece en sessionStorage de esta pestaña; no se serializa en localStorage.
+  persisted.tabResumeToken='';
+  if(persisted.submission)persisted.submission.secretToken=null;
+  localStorage.setItem(storageKeyFor(activeDossierId),JSON.stringify(persisted));
+  const el=$('save-state');
+  if(el)el.textContent=isSubmitted()?'Expediente enviado y bloqueado':'Guardado en esta pestaña privada';
+ }catch(e){
+  const el=$('save-state');
+  if(el)el.textContent='Aviso: espacio local lleno, descarga el respaldo';
+ }
+}
+function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function getPath(path){return path.split('.').reduce((o,k)=>o?.[k],state)}
+function setPath(path,value){const keys=path.split('.');let o=state;for(let i=0;i<keys.length-1;i++)o=o[keys[i]];o[keys[keys.length-1]]=value;save()}
+function option(path,value,title,desc='',mode='single',selected=false){return `<button type="button" class="choice ${selected?'selected':''}" data-path="${path}" data-value="${esc(value)}" data-mode="${mode}" aria-pressed="${selected}"><span class="choice-mark" aria-hidden="true"></span><span class="choice-text"><b>${esc(title)}</b>${desc?`<small>${esc(desc)}</small>`:''}</span></button>`}
+function choiceGroup(path,items,{mode='single',limit=0,grid=''}={}){const current=getPath(path);return `<div class="choice-grid ${grid}">${items.map(item=>{const value=typeof item==='string'?item:item.value;const title=typeof item==='string'?item:item.title;const desc=typeof item==='string'?'':(item.desc||'');const selected=mode==='multi'?(Array.isArray(current)&&current.includes(value)):current===value;return option(path,value,title,desc,mode,selected)}).join('')}</div>${limit?`<p class="limit-note">Puedes elegir hasta ${limit} opciones.</p>`:''}`}
+
+function markTypeGroup(){
+ const current=state.common.markType;
+ return `<div class="mark-grid">${MARK_TYPES.map(m=>{
+  const selected=current===m.value;
+  return `<button type="button" class="mark-card ${selected?'selected':''}" data-path="common.markType" data-value="${esc(m.value)}" data-mode="single" aria-pressed="${selected}">
+   <div class="mark-top"><span class="choice-mark" aria-hidden="true"></span><div class="mark-diagram" aria-hidden="true">${m.svg}</div></div>
+   <div class="mark-body"><b>${esc(m.title)}</b><small>${esc(m.desc)}</small><span class="mark-example">${esc(m.example)}</span></div>
+  </button>`;
+ }).join('')}</div>`;
+}
+
+function sliderGroup(){
+ return `<div class="slider-list">${PERSONALITY_SLIDERS.map(s=>{
+  const val=Number(state.common.sliders?.[s.key]||3);
+  const leftActive=val<=2?'active-pole':'';
+  const rightActive=val>=4?'active-pole':'';
+  const dots=[1,2,3,4,5].map(n=>`<button type="button" class="slider-dot ${val===n?'active':''}" data-action="slider" data-key="${s.key}" data-val="${n}" aria-label="${esc(s.left)} (${n} de 5) ${esc(s.right)}" aria-pressed="${val===n}">${n}</button>`).join('');
+  return `<div class="slider-row"><span class="slider-pole ${leftActive}">${esc(s.left)}</span><div class="slider-dots" role="group" aria-label="${esc(s.left)} vs ${esc(s.right)}">${dots}</div><span class="slider-pole right ${rightActive}">${esc(s.right)}</span></div>`;
+ }).join('')}</div>`;
+}
+
+function textField(path,label,placeholder='',hint='',type='text',{allowRecommend=false,example=''}={}){
+ const value=getPath(path)??'';
+ const isRec=allowRecommend&&value.trim()===RECOMMEND_TEXT;
+ const id=path.replace(/\./g,'-');
+ return `<div class="field">
+  <div class="field-head"><label for="${id}">${label}</label>${allowRecommend?`<button type="button" class="recommend-chip ${isRec?'active':''}" data-action="recommend" data-path="${path}">${isRec?'✓ Propuesta por el estudio':'✦ No lo sé aún · Recomiéndamelo'}</button>`:''}</div>
+  ${hint?`<p class="hint">${hint}</p>`:''}
+  ${example?`<span class="context-example">${esc(example)}</span>`:''}
+  <input class="text-input" id="${id}" type="${type}" data-path="${path}" value="${esc(value)}" placeholder="${esc(placeholder)}">
+ </div>`;
+}
+
+function areaField(path,label,placeholder='',hint='',rows=3,{allowRecommend=false,example=''}={}){
+ const value=getPath(path)??'';
+ const isRec=allowRecommend&&value.trim()===RECOMMEND_TEXT;
+ const id=path.replace(/\./g,'-');
+ return `<div class="field">
+  <div class="field-head"><label for="${id}">${label}</label>${allowRecommend?`<button type="button" class="recommend-chip ${isRec?'active':''}" data-action="recommend" data-path="${path}">${isRec?'✓ Propuesta por el estudio':'✦ No lo sé aún · Recomiéndamelo'}</button>`:''}</div>
+  ${hint?`<p class="hint">${hint}</p>`:''}
+  ${example?`<span class="context-example">${esc(example)}</span>`:''}
+  <textarea class="text-area" id="${id}" data-path="${path}" rows="${rows}" placeholder="${esc(placeholder)}">${esc(value)}</textarea>
+ </div>`;
+}
+
+function sectionIntro(title,desc){return `<div class="section-intro"><h3>${title}</h3><p>${desc}</p></div>`}
+
+function renderDossierBar(){
+ const bar=$('dossier-bar');
+ if(!bar)return;
+ bar.innerHTML=`<div class="dossier-bar-left"><span>Sesión privada de esta pestaña:</span><span class="dossier-code">${esc(activeDossierId.slice(0,18))}</span><span class="shared-note">Al cerrar esta pestaña y abrir una nueva se inicia un expediente en blanco.</span></div>
+ <div class="btn-row"><button type="button" class="mini-btn" data-action="new-dossier">+ Nuevo expediente</button><button type="button" class="mini-btn danger-outline" data-action="purge-dossier">Borrar borrador local</button></div>`;
+}
+
+function updateHeroDuration(){
+ const el=$('hero-duration');
+ if(!el)return;
+ const m=getMaturityMode();
+ el.textContent=m==='new'?'10–14':(m==='early'?'10–15':'14–18');
+}
+
+function renderStep0(){
+ const type=state.meta.projectType;
+ const maturity=getMaturityMode();
+ const nStatus=state.meta.nameStatus;
+ const showNamingBlock=nStatus&&nStatus!=='Ya tengo el nombre definitivo'&&nStatus!=='Nombre definitivo';
+ const showGrowthArch=maturity==='growth'||maturity==='rebrand'||(state.meta.architecture&&state.meta.architecture!=='Una sola marca principal');
+
+ return `${sectionIntro('Identifiquemos tu proyecto y su momento actual','Las siguientes etapas se ajustarán automáticamente según lo que elijas aquí.')}
+ <div class="field"><label>1. ¿Qué tipo de proyecto vamos a trabajar? *</label><div class="choice-grid type-grid">${PROJECT_TYPES.map(t=>option('meta.projectType',t.id,t.title,t.desc,'single',type===t.id).replace('<span class="choice-mark"','<span class="type-symbol" aria-hidden="true">'+t.icon+'</span><span class="choice-mark"')).join('')}</div></div>
+ <div class="field"><label>2. ¿En qué etapa se encuentra hoy el proyecto? *</label><p class="hint">Esta elección adapta el cuestionario: no preguntaremos lo mismo a una marca que nace desde cero que a una que busca renovarse o expandirse.</p>${choiceGroup('meta.stage',PROJECT_STAGES,{mode:'single'})}</div>
+ <div class="divider"></div>
+ <div class="input-grid">
+  ${textField('meta.projectName','3. Nombre de la marca o proyecto *','Escribe el nombre o un nombre provisional de trabajo','Si aún no tienes nombre definitivo, escribe un nombre provisional y marca la opción abajo.')}
+  ${textField('meta.location','Ciudad, país o mercado principal','Ej.: Medellín, Colombia · Latinoamérica · Global','Opcional. Ayuda a situar el contexto cultural y comercial.')}
+ </div>
+ <div class="field"><label>¿Cómo está el tema del nombre?</label>${choiceGroup('meta.nameStatus',NAME_STATUS_OPTIONS,{mode:'single'})}</div>
+ ${showNamingBlock?`<div class="adaptive-box"><h4>Exploración o evaluación de nombre</h4><p>Nos ayudará a proponer nombres con sentido o evaluar las opciones que ya tienes en mente.</p>
+  ${nStatus==='Evaluando opciones de nombre'?areaField('meta.nameCandidates','Escribe las opciones de nombre que estás considerando','Ej.: Opción A, Opción B, Opción C...','Incluye todas las alternativas que quieras que evaluemos.',2):''}
+  <div class="input-grid">
+   ${textField('meta.namingFeeling','¿Qué sensación o idea debería transmitir el nombre?','Ej.: cercanía, misterio nocturno, precisión, confianza...','',{allowRecommend:true})}
+   ${textField('meta.namingLanguage','Preferencia de idioma o estilo de palabra','Ej.: Español, Inglés, Neutro/Internacional, palabra corta...')}
+  </div>
+  ${textField('meta.namingWords','Palabras, conceptos o estilos que te gustan o que debemos evitar','Ej.: evitar nombres muy largos o difíciles de pronunciar')}
+ </div>`:''}
+ ${areaField('meta.nameStory','¿Hay alguna historia, significado o motivo detrás del nombre?','Ej.: iniciales, concepto, referencia cultural, palabra inventada...','Opcional. Muy útil para dar sentido a la identidad y narrativa.',2,{allowRecommend:true})}
+
+ ${needsAuditBlock()?`<div class="adaptive-box"><h4>${maturity==='rebrand'?'Diagnóstico de evolución (Rebranding)':'Revisión de la marca actual antes de escalar'}</h4><p>Como el proyecto ya tiene recorrido, queremos proteger lo que ya funciona y corregir lo que hoy frena su crecimiento.</p>
+  ${textField('common.rebrandTrigger','¿Qué motivó este cambio o actualización en este momento?','Ej.: llegamos a un nuevo público, la imagen actual se ve amateur, lanzamos nuevos servicios...')}
+  <div class="input-grid">
+   ${areaField('common.auditWorking','¿Qué funciona hoy y tiene valor que debemos conservar?','Ej.: reconocimiento del nombre, colores, comunidad fiel, reputación...','Opcional.',2)}
+   ${areaField('common.auditBroken','¿Qué sientes que falla, confunde o ya no te representa?','Ej.: no se lee bien en celular, parece de otra época, no transmite nuestro nivel real...','Opcional.',2)}
+  </div>
+ </div>`:''}
+
+ ${showGrowthArch?`<div class="adaptive-box"><h4>Crecimiento y relación entre líneas o proyectos</h4><p>Si planeas lanzar nuevas líneas, eventos o sub-marcas, definiremos cómo conviven sin confundir al público.</p>
+  <div class="field"><label>¿Cómo se organizará el proyecto?</label>${choiceGroup('meta.architecture',ARCHITECTURE_MODELS,{mode:'single'})}</div>
+  ${state.meta.architecture&&state.meta.architecture!=='Una sola marca principal'&&state.meta.architecture!=='No lo sé aún · Que el estudio recomiende'?areaField('meta.portfolioList','Cuéntanos qué líneas, eventos o productos existen o vienen en camino','Escribe los nombres y si van al mismo público o a públicos distintos.','Opcional.',2):''}
+  ${areaField('meta.futureExpansion','¿Qué planes de expansión ves para los próximos 1–2 años?','Ej.: lanzar merchandising, abrir segundo local, crear un sello o línea pro...','Opcional.',2)}
+ </div>`:''}
+
+ <div class="subsection"><h3>Contacto, toma de decisiones e inversión</h3><p>Estos datos nos permiten organizar el proceso de trabajo, las aprobaciones y dimensionar una propuesta realista.</p>
+  <div class="input-grid">
+   ${textField('meta.contact','Tu nombre y rol en el proyecto *','Ej.: Juan Pérez · Fundador')}
+   ${textField('meta.email','Correo electrónico válido *','nombre@correo.com','Obligatorio. Para enviarte confirmación y avances del proyecto.','email')}
+  </div>
+  ${textField('meta.website','Sitio web o perfil principal actual','https://... o @usuario','Opcional. Si ya existe presencia digital.')}
+  <div class="field"><label>¿Quién toma las decisiones y aprueba el proyecto?</label><p class="hint">Saber quién participa evita reprocesos o cambios de rumbo al final.</p>${choiceGroup('common.decisionMakers',DECISION_MAKER_OPTIONS,{mode:'single'})}</div>
+  ${state.common.decisionMakers&&state.common.decisionMakers!=='Solo yo tomo la decisión'?textField('common.decisionNotes','¿Quiénes más participan en la aprobación?','Ej.: mi socia Laura (operaciones) y director comercial','Opcional.'):''}
+  <div class="field"><label>Rango de inversión o presupuesto estimado para este proyecto</label><p class="hint">Nos ayuda a recomendarte un alcance y entregables acordes a tu etapa real.</p>${choiceGroup('common.budgetRange',BUDGET_RANGE_OPTIONS,{mode:'single'})}</div>
+ </div>
+
+ ${isAlemontProject()?`<div class="reference-card">${ALEMONT_REFERENCE_PUBLIC_URL&&/^https:\/\//.test(ALEMONT_REFERENCE_PUBLIC_URL)?`<img class="reference-image" src="${esc(ALEMONT_REFERENCE_PUBLIC_URL)}" alt="Referencia tipográfica ALEMONT autorizada para publicación">`:`<div class="reference-image" role="img" aria-label="Referencia ALEMONT conservada en archivo privado" style="display:grid;place-items:center;background:#080908;color:#c8f169;font-weight:800;letter-spacing:.12em">ALEMONT</div>`}<div><b>Punto de partida recibido</b><p>Para ALEMONT contamos con el nombre y una referencia tipográfica de trazo tipo pincel. El original se conserva como recurso privado del estudio y no queda incrustado en el formulario público.</p><span class="reference-badge">Referencia del cliente</span></div></div>`:''}
+ <div id="step-error" class="error"></div>`;
+}
+
+function renderSpecific(){const type=state.meta.projectType;let out='';
+ if(type==='artist')out=`<div class="subsection">${sectionIntro('Tu universo musical','Queremos entender tu papel en la escena y el lenguaje sonoro que debería inspirar la identidad.')}
+ <div class="field"><label>¿Cuál describe mejor tu proyecto?</label>${choiceGroup('specific.artist.role',['DJ / selector','Productor musical','Artista live / performance','Banda o proyecto colaborativo','Sello discográfico','Promotora o colectivo','Otro'],{mode:'multi',limit:2})}</div>
+ <div class="field"><label>¿Qué géneros o influencias forman parte de tu sonido?</label>${choiceGroup('specific.artist.genres',['Techno / Melodic Techno','Hard Techno / Industrial','Tech House / Minimal','Afro House / Organic House','House / Progressive','Trance / Psytrance','Drum & Bass / Bass','EDM / Mainstage','Ambient / Experimental','Otros'],{mode:'multi',limit:5})}</div>
+ ${areaField('specific.artist.influences','Artistas, sellos o escenas que ayudan a explicar tu sonido','Puedes escribir nombres o enlaces. No tienen que ser referentes visuales.','Opcional.',2)}
+ <div class="field"><label>¿Hacia dónde quieres proyectar el proyecto?</label>${choiceGroup('specific.artist.position',['Clubes y escena underground','Festivales y escenarios grandes','Lanzamientos y sellos discográficos','Proyecto internacional / giras','Crear un sello, evento o comunidad','Todavía estoy definiéndolo'],{mode:'multi',limit:3})}</div>
+ ${areaField('specific.artist.soundAtmosphere','Si tu música fuera una atmósfera o lugar, ¿cómo la describirías?','Ej.: tensión nocturna, energía cruda, viaje hipnótico, euforia, elegancia, oscuridad...','Opcional. Responde con tus propias palabras.',2)}
+ </div>`;
+ else if(type==='business')out=`<div class="subsection">${sectionIntro('Tu negocio y su mercado','Necesitamos entender qué ofrece, a quién atiende y qué lugar quiere ocupar.')}
+ <div class="input-grid">
+  ${textField('specific.business.sector','¿En qué sector o actividad trabaja?','Ej.: gastronomía, moda, construcción, bienestar, educación...')}
+  ${textField('specific.business.market','¿En qué ciudad, región o mercado opera?','Ej.: Medellín y área metropolitana; Colombia; mercado internacional...')}
+ </div>
+ <div class="field"><label>¿A quién le vende principalmente?</label>${choiceGroup('specific.business.businessModel',['Consumidor final directo (B2C)','Empresas o instituciones (B2B)','Ambos (Consumidores y empresas)'],{mode:'single'})}</div>
+ ${state.specific.business.businessModel&&state.specific.business.businessModel!=='Consumidor final directo (B2C)'?`<div class="adaptive-box"><h4>Cuando vendes a otras empresas</h4><p>Las empresas evalúan tanto el resultado como la seguridad y respaldo detrás de tu marca.</p>
+  <div class="input-grid">
+   ${textField('specific.business.buyingCommittee','¿Con qué perfiles hablas para cerrar una venta?','Ej.: Dueño/CEO, Gerente de Marketing, Compras, Área Técnica...')}
+   ${textField('specific.business.salesCycle','¿Cuánto suele tardar un cliente en decidirse?','Ej.: inmediato, 1–4 semanas, varios meses...')}
+  </div>
+ </div>`:''}
+ <div class="field"><label>¿Qué posicionamiento te interesa construir?</label>${choiceGroup('specific.business.positioning',['Especialista y experto','Premium / alta gama','Cercano y accesible','Innovador y diferente','Tradicional y confiable','Local y comunitario','Ágil y práctico'],{mode:'multi',limit:3})}</div>
+ ${areaField('specific.business.customerPromise','¿Qué debería prometer o garantizar la marca a sus clientes?','Ej.: calidad constante, atención personalizada, rapidez, confianza, experiencia...','Opcional.',2)}
+ </div>`;
+ else if(type==='tech')out=`<div class="subsection">${sectionIntro('El producto y la experiencia digital','Una marca tecnológica debe expresar tanto su propuesta como la experiencia de uso.')}
+ <div class="field"><label>¿Qué tipo de solución estás desarrollando?</label>${choiceGroup('specific.tech.kind',['Aplicación móvil','Plataforma web / SaaS','Software empresarial','Herramienta con inteligencia artificial','Marketplace / comunidad digital','Hardware + software','Otro'],{mode:'single'})}</div>
+ <div class="field"><label>¿En qué etapa técnica se encuentra?</label>${choiceGroup('specific.tech.stage',['Idea en validación','Prototipo o MVP','En desarrollo','Producto ya publicado','Producto en crecimiento o rediseño'],{mode:'single'})}</div>
+ <div class="field"><label>¿Dónde se utilizará?</label>${choiceGroup('specific.tech.platforms',['Web / navegador','iOS','Android','Escritorio','Dispositivos físicos','Varias plataformas'],{mode:'multi',limit:4})}</div>
+ ${(state.specific.tech.platforms||[]).some(p=>p==='iOS'||p==='Android')?textField('specific.tech.asoKeywords','¿Con qué palabras buscarían tu app en App Store o Google Play?','Ej.: editor de fotos, meditación, finanzas personales...','Opcional. Nos ayuda a pensar el icono y la presentación en tiendas.'):''}
+ ${areaField('specific.tech.coreExperience','¿Qué logra hacer una persona gracias a este producto?','Describe la experiencia principal sin necesidad de términos técnicos.',2)}
+ ${areaField('specific.tech.innovation','¿Qué lo hace diferente de otras soluciones?','Puede ser su facilidad de uso, rapidez, enfoque o metodología.','Opcional.',2)}
+ </div>`;
+ else if(type==='personal')out=`<div class="subsection">${sectionIntro('Tu trayectoria y enfoque profesional','La identidad debe reflejar quién eres y qué quieres que las personas recuerden al recomendarte.')}
+ ${textField('specific.personal.profession','¿A qué te dedicas o cómo te presentas profesionalmente?','Ej.: arquitecta, consultor financiero, creadora de contenido...')}
+ ${areaField('specific.personal.focus','¿En qué temas o habilidades quieres ser reconocido como referente?','Menciona tus especialidades, experiencia o áreas de trabajo.',2)}
+ ${areaField('specific.personal.pov','¿Qué idea o forma de trabajar defiendes en tu sector que pocos dicen?','Tu criterio propio es lo que te diferencia de un currículum convencional.','Opcional.',2,{allowRecommend:true})}
+ <div class="field"><label>¿En qué formatos te expresas con mayor comodidad?</label>${choiceGroup('specific.personal.contentFormat',['Textos, artículos o publicaciones','Video corto o frente a cámara','Audio, entrevistas o podcast','Diseño, fotografía o portafolio visual','Charlas, clases o talleres en vivo'],{mode:'multi',limit:3})}</div>
+ <div class="field"><label>¿Dónde tendrá presencia tu marca personal?</label>${choiceGroup('specific.personal.publicPresence',['Redes y creación de contenido','Consultoría o servicios profesionales','Conferencias y formación','Portafolio y búsqueda de oportunidades','Medios, prensa o publicaciones','Emprendimiento o negocio propio'],{mode:'multi',limit:4})}</div>
+ ${areaField('specific.personal.boundaries','¿Hay aspectos de tu vida privada que prefieres mantener fuera de la marca?','Opcional. Nos ayuda a cuidar el límite entre lo personal y lo profesional.',2)}
+ </div>`;
+ else if(type==='product')out=`<div class="subsection">${sectionIntro('El producto o servicio','Buscamos entender qué recibe el cliente y por qué debería elegirlo.')}
+ ${textField('specific.product.category','¿Qué tipo de producto o servicio es?','Ej.: cosmética natural, consultoría, mobiliario, alimentos...')}
+ <div class="input-grid">
+  <div class="field"><label>Frecuencia de compra</label>${choiceGroup('specific.product.purchaseModel',['Compra única o puntual','Consumible / recompra frecuente','Suscripción o membresía'],{mode:'single'})}</div>
+  <div class="field"><label>Nivel de precio en el mercado</label>${choiceGroup('specific.product.priceTier',['Accesible / entrada','Gama media / valor','Premium / alta gama','Lujo / edición limitada'],{mode:'single'})}</div>
+ </div>
+ ${areaField('specific.product.benefit','¿Qué beneficio concreto obtiene quien lo compra o contrata?','Describe el resultado o la necesidad que resuelve.',2)}
+ <div class="field"><label>¿Dónde se ofrecerá o comercializará?</label>${choiceGroup('specific.product.channel',['Tienda física','Tienda online / ecommerce','Distribuidores o puntos aliados','Venta directa / WhatsApp','Suscripción o plataforma','Ferias y eventos','Prestación presencial o a domicilio'],{mode:'multi',limit:4})}</div>
+ ${areaField('specific.product.differentiator','¿Qué lo hace distinto frente a alternativas similares?','Puede ser su calidad, origen, método, diseño, experiencia o precio.','Opcional.',2)}
+ </div>`;
+ return out;
+}
+
+function renderStep1(){
+ const maturity=getMaturityMode();
+ return `${sectionIntro('La esencia, el público y qué te hace diferente','Responde en tus propias palabras. Cada pregunta incluye un ejemplo de tu sector y la opción de pedir recomendación del estudio.')}
+ ${areaField('common.summary',questionByType()+' *','Explícalo con sencillez, como se lo contarías a alguien que aún no te conoce.','Esta respuesta es la base principal de todo el proyecto.',3,{example:getExample('summary')})}
+
+ <div class="input-grid">
+  ${areaField('common.originStory','¿Cómo nació este proyecto y qué te impulsó a crearlo?','Cuenta el momento, la necesidad o la idea que dio origen al proyecto.','Opcional. Nos permite construir una historia auténtica.',2,{allowRecommend:true,example:getExample('originStory')})}
+  ${areaField('common.founderBackground','¿Qué experiencia o recorrido respalda a quienes están detrás?','¿Qué sabías o hacías antes que te da criterio para liderar esto?','Opcional. Aporta credibilidad real a la marca.',2)}
+ </div>
+
+ <div class="input-grid">
+  ${areaField('common.enemy','¿Qué te molesta de cómo se hacen las cosas hoy en tu sector?','Nombra lo que ves mal en tu industria y quieres hacer diferente.','Opcional. Ayuda a darle postura y carácter a la marca.',2,{allowRecommend:true,example:getExample('enemy')})}
+  ${areaField('common.coreBelief','¿Cuál es la idea o convicción que guía todo tu trabajo?','Completa mentalmente: "En este proyecto creemos que..."','Opcional.',2,{allowRecommend:true,example:getExample('coreBelief')})}
+ </div>
+
+ ${maturity!=='new'?`<div class="input-grid">
+  ${areaField('common.mission','¿Qué hace tu marca día a día para aportar valor a sus clientes?','Describe tu compromiso cotidiano en una o dos frases.','Opcional.',2,{allowRecommend:true})}
+  ${areaField('common.vision','¿Dónde quieres ver este proyecto en 3 a 5 años?','Describe tu meta o el lugar que quieres ocupar a mediano plazo.','Opcional.',2,{allowRecommend:true})}
+ </div>`:areaField('common.vision','¿Qué te gustaría lograr con este proyecto en los próximos 2 a 3 años?','Describe tu ambición principal a mediano plazo.','Opcional.',2,{allowRecommend:true})}
+
+ <div class="field"><label>¿Qué valores son innegociables para tu marca?</label><p class="hint">Elige de 3 a 5 principios que representen tu forma de trabajar.</p>${choiceGroup('common.values',CORE_VALUES_LIST,{mode:'multi',limit:5})}</div>
+
+ <div class="subsection"><h3>Las personas a las que quieres llegar</h3><p>Cuanto mejor entendamos a tu público real, más fácil será conectar con él sin sonar genéricos.</p>
+  ${areaField('common.audience','¿Quién es tu cliente o público ideal? *','Describe quiénes son, qué les interesa, qué estilo de vida tienen y qué buscan.','Piensa en las personas reales que más disfrutarán o necesitarán tu propuesta.',3,{example:getExample('audience')})}
+  <div class="input-grid">
+   ${textField('common.audienceDemographics','Perfil general (Edad aproximada, ciudad o país, nivel de gasto)','Ej.: 24–40 años, urbano, gasto medio-alto...','Opcional.')}
+   ${textField('common.secondaryAudiences','¿Hay otros públicos importantes? (Aliados, prensa, empresas...)','Ej.: promotores de eventos, distribuidores, inversores...','Opcional.')}
+  </div>
+  <div class="input-grid">
+   ${areaField('common.audienceProblem','¿Qué problema, necesidad o deseo específico les resuelves?','¿Qué frustración tenían antes de conocerte?','Opcional.',2)}
+   ${areaField('common.audienceLanguage','¿Qué frases o palabras usa tu público cuando habla de lo que busca?','Frases reales de mensajes, reseñas o conversaciones cotidianas.','Opcional. Nos ayuda a hablar su mismo idioma.',2,{allowRecommend:true,example:getExample('audienceLanguage')})}
+  </div>
+  ${areaField('common.notFor','¿Para quién NO es este proyecto?','Definir a quién no buscas atraer ayuda a enfocar mejor la marca.','Opcional.',2,{allowRecommend:true})}
+ </div>
+
+ <div class="subsection"><h3>Tu diferencial y el entorno</h3><p>Analizamos qué te hace único y quiénes más están en el mapa para no parecernos a ellos.</p>
+  <div class="input-grid">
+   ${areaField('common.keyBenefit','¿Cuál es el beneficio principal que recibe quien te elige?','El resultado más claro o valioso que obtiene contigo.','Opcional.',2)}
+   ${areaField('common.difference','¿Por qué alguien debería elegirte a ti frente a otras opciones?','¿Qué haces diferente o mejor que las alternativas actuales?','Buscamos una ventaja real y honesta.',2,{allowRecommend:true,example:getExample('difference')})}
+  </div>
+  ${areaField('common.proofPoints','¿Qué hechos o pruebas respaldan lo que ofreces?','Ej.: trayectoria, resultados reales, calidad de materiales, comunidad, método propio...','Opcional. Da confianza inmediata a nuevos clientes.',2)}
+  <div class="input-grid">
+   ${areaField('common.competitors','Competidores o referentes de tu categoría','Nombra 2 a 5 proyectos o marcas locales e internacionales con los que te comparan.','Opcional.',2,{example:getExample('competitors')})}
+   ${areaField('common.categoryCliches','¿Qué clichés o lugares comunes de tu sector quieres evitar?','Ej.: colores repetidos, frases gastadas o estilos que todos copian.','Opcional.',2,{allowRecommend:true})}
+  </div>
+  ${areaField('common.refuseToBe','¿Qué NO quieres ser ni en qué quieres competir?','Ej.: no queremos competir por precio barato ni vernos como una marca masiva.','Opcional.',2,{allowRecommend:true})}
+ </div>
+ ${renderSpecific()}
+ <div id="step-error" class="error"></div>`;
+}
+
+function questionByType(){return ({artist:'¿Cómo describirías tu proyecto musical y qué ofreces al público?',business:'¿Qué hace tu negocio y qué productos o servicios ofrece?',tech:'¿Qué es tu producto tecnológico y qué problema ayuda a resolver?',personal:'¿Quién eres profesionalmente y qué ofreces a las personas que te siguen o contratan?',product:'¿Qué es el producto o servicio y qué necesidad atiende?'})[state.meta.projectType]||'¿Qué es tu proyecto y qué hace?'}
+
+function renderStep2(){
+ return `${sectionIntro('Personalidad, tono de comunicación e identidad visual','No necesitas usar términos de diseño ni elegir soluciones técnicas: cuéntanos qué carácter buscas y el estudio traducirá esto en un sistema visual profesional.')}
+ <div class="field"><label>1. Si tu marca fuera una persona, ¿qué cualidades tendría?</label><p class="hint">Elige de 3 a 5 rasgos que mejor la definan.</p>${choiceGroup('common.personality',['Innovadora','Sofisticada','Cercana','Audaz','Elegante','Enérgica','Confiable','Minimalista','Creativa','Exclusiva','Natural','Experimental','Técnica','Humana','Artesanal','Poderosa'],{mode:'multi',limit:5})}</div>
+ <div class="field"><label>2. ¿Cómo debe sentirse su forma de comunicar?</label><p class="hint">Marca del 1 al 5 qué extremo se parece más a tu marca (3 es equilibrio neutral).</p>${sliderGroup()}</div>
+ <div class="field"><label>3. ¿Qué actitud narrativa te representa mejor?</label>${choiceGroup('common.manifestoTone',MANIFESTO_TONE_OPTIONS,{mode:'single'})}</div>
+ <div class="input-grid">
+  ${textField('common.voiceAdmires','Marcas o creadores cuya forma de hablar admiras','Ej.: Nike, Apple, Resident Advisor, un referente...','Opcional.', 'text', {allowRecommend:true})}
+  ${textField('common.customerTerm','¿Cómo prefieres llamar a quienes te siguen o compran?','Ej.: clientes, comunidad, miembros, usuarios, oyentes...','Opcional.')}
+ </div>
+ <div class="input-grid">
+  ${textField('common.tagline','¿Ya tienes una frase o lema (tagline)?','Escríbelo aquí o déjalo libre si quieres propuestas','Opcional.', 'text', {allowRecommend:true})}
+  ${state.common.tagline.trim()&&state.common.tagline.trim()!==RECOMMEND_TEXT?textField('common.taglineFeedback','¿Qué te gusta o qué cambiarías de esa frase actual?','Ej.: es clara pero muy larga, buscamos algo con más fuerza...'):textField('common.brandExperience','¿Qué sensación debe dejar tu marca en quien la descubre?','Ej.: seguridad inmediata, atmósfera nocturna, cercanía, admiración...')}
+ </div>
+ <div class="input-grid">
+  ${textField('common.vocabularyUse','Palabras o conceptos que SÍ van con tu mundo','Ej.: precisión, ritual, crudo, oficio, futuro...','Opcional.')}
+  ${textField('common.vocabularyAvoid','Palabras o expresiones que NUNCA usaríamos','Ej.: "revolucionario", "soluciones integrales", lenguaje acartonado...','Opcional.')}
+ </div>
+
+ <div class="subsection"><h3>Preferencias para el identificador visual</h3><p>No hace falta saber de logotipos, isotipos, imagotipos o isologos. Si prefieres que nuestro equipo defina la estructura óptima, deja marcada la primera opción.</p>
+  <div class="field"><label>¿Cómo imaginas que las personas reconozcan tu marca en el día a día?</label>${markTypeGroup()}</div>
+  <div class="field"><label>¿En qué formatos prácticos necesitarás usar el identificador?</label><p class="hint">Marca todo lo que creas útil; el estudio preparará los archivos correspondientes.</p>${choiceGroup('common.markNeeds',MARK_NEEDS_OPTIONS,{mode:'multi',limit:6})}</div>
+  <div class="field"><label>¿Qué sensación visual prefieres en las formas y letras?</label>${choiceGroup('common.markConstruction',MARK_CONSTRUCTION_OPTIONS,{mode:'single'})}</div>
+  <div class="input-grid">
+   ${areaField('common.symbolsInclude','Ideas, símbolos o metáforas que te gustaría explorar','Ej.: geometría, ondas sonoras, iniciales, naturaleza, abstracción...','Opcional.',2,{allowRecommend:true})}
+   ${areaField('common.symbolsAvoid','Símbolos o figuras que definitivamente NO quieres ver','Ej.: notas musicales, coronas, bombillos, globos terráqueos...','Opcional.',2)}
+  </div>
+ </div>
+
+ <div class="subsection"><h3>Universo estético: estilo, color, tipografía e imagen</h3><p>Estas elecciones ayudan a calibrar el gusto visual sin limitarte.</p>
+  <div class="field"><label>¿Qué estilos visuales te atraen más?</label><p class="hint">Elige hasta tres referencias de estilo.</p>${choiceGroup('common.styles',['Limpio y minimalista','Geométrico y estructurado','Orgánico y fluido','Expresivo y con carácter','Elegante y sobrio','Experimental y atrevido','Clásico y atemporal','Tecnológico y contemporáneo','Cálido y artesanal'],{mode:'multi',limit:3})}</div>
+  ${areaField('common.avoid','¿Qué NO debería transmitir tu imagen visual?','Ej.: genérica, infantil, demasiado seria, recargada, agresiva, poco profesional...','Nos ayuda a descartar caminos equivocados desde el inicio.',2)}
+  <div class="field"><label>¿Qué ambiente general imaginas para la marca?</label>${choiceGroup('common.surfaceMode',SURFACE_MODE_OPTIONS,{mode:'single'})}</div>
+  <div class="field"><label>¿Cómo estamos respecto a los colores?</label>${choiceGroup('common.palette',[{value:'fixed',title:'Ya tengo colores definidos',desc:'Hay colores corporativos que deben conservarse.'},{value:'preferences',title:'Tengo algunas preferencias',desc:'Hay tonos que me atraen o que quiero explorar.'},{value:'open',title:'Estoy abierto a una propuesta',desc:'El estudio puede crear la paleta desde cero.'}])}</div>
+  <div class="input-grid">
+   ${state.common.palette==='fixed'||state.common.palette==='preferences'?textField('common.colors','¿Qué colores debemos considerar?','Nombres, códigos HEX o descripción.'):textField('common.colors','¿Algún color que te llame la atención? (Opcional)','Ej.: negro mate, verde lima, terracota, azul profundo...')}
+   ${textField('common.colorsAvoid','¿Algún color que debamos evitar?','Ej.: evitar neones, rosado, dorado cliché...')}
+  </div>
+  <div class="field"><label>¿Cómo deberían verse los textos y titulares de tu marca?</label>${choiceGroup('common.typographyDir',TYPOGRAPHY_DIR_OPTIONS,{mode:'single'})}</div>
+  <div class="field"><label>¿Qué estilo de fotografía o gráfica acompaña mejor tu proyecto?</label>${choiceGroup('common.imageryStyle',IMAGERY_STYLE_OPTIONS,{mode:'multi',limit:2})}</div>
+  <div class="field"><label>¿Qué estilo prefieres para iconos o detalles gráficos?</label>${choiceGroup('common.iconographyStyle',ICONOGRAPHY_STYLE_OPTIONS,{mode:'single'})}</div>
+ </div>
+
+ ${isAlemontProject()?`<div class="subsection"><h3>Una referencia ya definida para ALEMONT</h3><p>El nombre y el lettering de pincel compartido son el punto de partida conocido. Queremos precisar el nivel de fidelidad que debemos mantener.</p><div class="reference-card">${ALEMONT_REFERENCE_PUBLIC_URL&&/^https:\/\//.test(ALEMONT_REFERENCE_PUBLIC_URL)?`<img class="reference-image" src="${esc(ALEMONT_REFERENCE_PUBLIC_URL)}" alt="Referencia tipográfica ALEMONT autorizada para publicación">`:`<div class="reference-image" role="img" aria-label="Referencia ALEMONT conservada en archivo privado" style="display:grid;place-items:center;background:#080908;color:#c8f169;font-weight:800;letter-spacing:.12em">ALEMONT</div>`}<div><b>Referencia tipográfica recibida</b><p>Nombre ALEMONT, con escritura blanca de trazo tipo pincel sobre fondo negro. El archivo visual original se mantiene fuera del directorio público.</p><span class="reference-badge">Elemento base</span></div></div><div class="field"><label>¿Cómo debemos trabajar esta escritura?</label>${choiceGroup('specific.artist.logoFidelity',[{value:'Mantenerla exactamente',title:'Conservarla tal como está',desc:'La escritura debe mantenerse sin cambios.'},{value:'Conservar el carácter',title:'Mantener su carácter y permitir ajustes',desc:'Se pueden corregir proporciones, limpieza y legibilidad sin perder su personalidad.'},{value:'Usarla como referencia',title:'Tomarla como referencia, con libertad creativa',desc:'Puede inspirar una evolución tipográfica más amplia.'}])}</div></div>`:(getMaturityMode()!=='new'?`<div class="subsection"><h3>Materiales o elementos visuales actuales</h3>
+  ${areaField('common.existing','¿Qué elementos visuales existen hoy?','Describe logos actuales, tipografías, empaques o materiales vigentes. Si no existe nada todavía, escribe “ninguno”.','Opcional.',2)}
+  ${state.common.existing&&state.common.existing.trim().toLowerCase()!=='ninguno'?`<div class="field"><label>¿Qué nivel de cambio buscas sobre lo que ya existe?</label>${choiceGroup('common.existingFidelity',[{value:'Conservar sin cambios',title:'Conservar sin cambios',desc:'Solo integrar al nuevo sistema.'},{value:'Refinar y modernizar',title:'Refinar manteniendo su esencia',desc:'Mejorar proporciones, limpieza y legibilidad.'},{value:'Rediseño completo',title:'Propuesta completamente nueva',desc:'Libertad total para rediseñar.'}],{mode:'single'})}</div>`:''}
+ </div>`:'')}
+ ${renderAssetUploader()}
+ ${areaField('common.references','¿Hay marcas, cuentas, portadas o diseños que te gusten? ¿Qué te atrae de ellos?','Pega enlaces o describe ejemplos. También puedes dejarlo vacío si no tienes referencias.','No buscamos copiarlos; nos ayudan a entender tu criterio visual.',3,{allowRecommend:true})}
+ <div id="step-error" class="error"></div>`;
+}
+
+function renderStep3(){
+ const uses=USES[state.meta.projectType]||[];
+ return `${sectionIntro('Dónde vivirá la marca, entregables y tiempos reales','Esta etapa nos permite priorizar formatos, producción física o digital y fechas clave.')}
+ <div class="field"><label>1. ¿En qué lugares o formatos se utilizará principalmente la marca? *</label><p class="hint">Elige hasta cinco aplicaciones prioritarias.</p>${choiceGroup('common.uses',uses,{mode:'multi',limit:5})}</div>
+ <div class="field"><label>2. ¿Qué canales digitales o físicos están activos o priorizarás?</label><p class="hint">Elige hasta cinco canales clave.</p>${choiceGroup('common.activeChannels',ACTIVE_CHANNELS_OPTIONS,{mode:'multi',limit:5})}</div>
+ <div class="field"><label>3. ¿Qué entregables te interesa incluir en el proyecto?</label><p class="hint">Elige hasta cinco opciones para alinear el alcance desde el inicio.</p>${choiceGroup('common.scope',SCOPE_OPTIONS,{mode:'multi',limit:5})}</div>
+ ${needsGuidelinesBlock()?`<div class="adaptive-box"><h4>Guía o manual de marca</h4><p>Definimos qué tan detallado debe ser el documento de normas para tu equipo.</p>
+  <div class="input-grid">
+   <div class="field"><label>¿Quién usará principalmente esta guía?</label>${choiceGroup('common.guidelinesAudience',['Diseñadores y creativos','Todo el equipo y marketing','Aliados externos y proveedores'],{mode:'single'})}</div>
+   <div class="field"><label>Nivel de profundidad</label>${choiceGroup('common.guidelinesFormat',['Guía esencial práctica (reglas clave)','Manual completo detallado'],{mode:'single'})}</div>
+  </div>
+ </div>`:''}
+ ${needsPackagingBlock()?`<div class="adaptive-box"><h4>Detalles de empaque y producto físico</h4><p>Como tu proyecto incluye producto físico o empaque, precisamos el envase, acabados y datos obligatorios.</p>
+  <div class="input-grid">
+   ${textField('common.packagingType','Tipo de envase, empaque o soporte','Ej.: caja rígida, bolsa stand-up, frasco de vidrio, etiqueta, merch...','Opcional.')}
+   ${textField('common.packagingFinish','Acabados y sensación deseada','Ej.: cartón kraft reciclado, laminado mate suave, relieve, foil metálico...','Opcional.')}
+  </div>
+  <div class="input-grid">
+   ${textField('common.packagingSustainability','Sostenibilidad o nivel de producción','Ej.: reciclable/FSC, compostable, tiraje pequeño vs. masivo...','Opcional.')}
+   ${textField('common.packagingLegal','Información obligatoria en etiqueta o empaque','Ej.: ingredientes, peso neto, tabla nutricional, código de barras, sellos...','Opcional.')}
+  </div>
+ </div>`:''}
+ <div class="subsection"><h3>Fecha real de necesidad, lanzamiento y metas</h3><p>Conocer tu fecha real y objetivo principal nos permite organizar el cronograma sin sorpresas.</p>
+  <div class="field"><label>¿Qué tipo de plazo manejas?</label>${choiceGroup('common.deadlineType',DEADLINE_TYPE_OPTIONS,{mode:'single'})}</div>
+  <div class="input-grid">
+   ${textField('common.deadline','Fecha real de necesidad o hito','Ej.: 15/03/2027 · Lanzamiento de temporada · Apertura','Opcional.')}
+   ${textField('common.launchAudience','¿A quién le presentaremos primero la marca?','Ej.: comunidad actual, clientes B2B, prensa, público general...','Opcional.')}
+  </div>
+  <div class="input-grid">
+   ${textField('common.businessGoal12m','¿Cuál es tu objetivo principal para los próximos 12 meses?','Ej.: posicionar el proyecto, lanzar primer EP/línea, captar clientes...','Opcional.')}
+   ${textField('common.successMetric','¿Cómo sabremos que el proyecto fue un éxito?','Ej.: reconocimiento, ventas directas, contrataciones, comunidad...','Opcional.')}
+  </div>
+  <div class="input-grid">
+   ${textField('common.partnerships','¿Planeas colaboraciones o alianzas con otras marcas/artistas?','Ej.: eventos conjuntos, sellos aliados, creadores de contenido...','Opcional.')}
+   ${textField('common.constraints','Condiciones técnicas especiales a tener en cuenta','Ej.: bordado, impresión a 1 tinta, pantallas LED, tamaños muy pequeños...','Opcional.')}
+  </div>
+ </div>
+ <div class="notice">El equipo verificará que tu identidad funcione con total legibilidad tanto en pantallas pequeñas como en impresión y fondos claros u oscuros.</div>
+ <div id="step-error" class="error"></div>`;
+}
+
+function getSkillReadiness(){
+ const sumOk=state.common.summary.trim().length>=15;
+ const audOk=state.common.audience.trim().length>=10;
+ const hasCore=!!(state.meta.projectName.trim()&&state.meta.projectType&&state.meta.stage&&isValidEmail(state.meta.email)&&sumOk&&audOk);
+ const hasStrategy=!!(hasCore&&(state.common.values.length>=2||state.common.vision.trim().length>=10)&&state.common.difference.trim().length>=10);
+ const hasPos=!!(state.common.difference.trim().length>=10&&(state.common.competitors.trim().length>=4||state.common.refuseToBe.trim().length>=6));
+ const hasStory=!!(state.common.originStory.trim().length>=10||state.common.enemy.trim().length>=8||state.common.coreBelief.trim().length>=8);
+ const hasVisual=!!(state.common.personality.length>=2&&state.common.markType&&state.common.styles.length>=1);
+ const hasVoice=!!(state.common.personality.length>=2&&(state.common.voiceAdmires.trim().length>=3||state.common.vocabularyUse.trim().length>=4||state.common.tagline.trim().length>=3||state.common.keyBenefit.trim().length>=8));
+ const hasApps=!!(state.common.uses.length>=1&&state.common.scope.length>=1);
+ const hasLaunch=!!(state.common.deadline.trim().length>=4||state.common.businessGoal12m.trim().length>=8||state.common.successMetric.trim().length>=6);
+ return [
+  {name:'Contexto base',ready:hasCore,optional:false,label:hasCore?'Completo':'Faltan datos'},
+  {name:'Estrategia de marca',ready:hasStrategy,optional:false,label:hasStrategy?'Listo':'En progreso'},
+  {name:'Posicionamiento',ready:hasPos,optional:false,label:hasPos?'Listo':'En progreso'},
+  {name:'Historia y manifiesto',ready:hasStory,optional:true,label:hasStory?'Listo':'Opcional'},
+  {name:'Identidad visual',ready:hasVisual,optional:false,label:hasVisual?'Listo':'En progreso'},
+  {name:'Voz y mensajes',ready:hasVoice,optional:false,label:hasVoice?'Listo':'En progreso'},
+  {name:'Aplicaciones y guía',ready:hasVisual&&hasApps,optional:false,label:(hasVisual&&hasApps)?'Listo':'En progreso'},
+  {name:'Lanzamiento y metas',ready:hasLaunch,optional:true,label:hasLaunch?'Listo':'Opcional'}
+ ];
+}
+
+function validateAllSteps(){
+ const missing=[];
+ if(!state.meta.projectType)missing.push({step:0,label:'Etapa 01 · Seleccionar el tipo de proyecto'});
+ if(!state.meta.stage)missing.push({step:0,label:'Etapa 01 · Indicar la etapa actual del proyecto'});
+ if(!state.meta.projectName.trim())missing.push({step:0,label:'Etapa 01 · Escribir el nombre (o nombre provisional) del proyecto'});
+ if(!state.meta.contact.trim())missing.push({step:0,label:'Etapa 01 · Indicar tu nombre y rol'});
+ if(!isValidEmail(state.meta.email))missing.push({step:0,label:'Etapa 01 · Escribir un correo electrónico con formato válido (ej. nombre@dominio.com)'});
+ if(state.common.summary.trim().length<15)missing.push({step:1,label:'Etapa 02 · Describir qué hace el proyecto (mínimo 15 caracteres)'});
+ if(state.common.audience.trim().length<10)missing.push({step:1,label:'Etapa 02 · Describir el cliente o público ideal'});
+ if(!state.common.personality.length&&!state.common.styles.length)missing.push({step:2,label:'Etapa 03 · Elegir al menos una cualidad de personalidad o estilo visual'});
+ if(!state.common.uses.length)missing.push({step:3,label:'Etapa 04 · Seleccionar al menos una aplicación o formato prioritario'});
+ const missingBlobs=(state.attachments||[]).filter(a=>a.missingBlob&&!assetFiles.has(a.id));
+ if(missingBlobs.length)missing.push({step:2,label:`Etapa 03 · Re-adjuntar ${missingBlobs.length} archivo(s) perdido(s) al recargar`});
+ if(!state.common.privacyConsent)missing.push({step:4,label:'Etapa 05 · Aceptar el aviso de privacidad y tratamiento de datos'});
+ return missing;
+}
+
+function renderSummary(){const sections=buildSections();return sections.map(s=>`<div class="summary-section"><h3>${esc(s.title)}</h3>${s.items.length?s.items.map(i=>`<div class="summary-line"><b>${esc(i[0])}:</b> ${esc(i[1])}</div>`).join(''):'<div class="summary-line">Sin respuestas registradas.</div>'}</div>`).join('')}
+
+function renderStep4(){
+ const readiness=getSkillReadiness();
+ const missing=validateAllSteps();
+ const submitted=isSubmitted();
+ const partial=state.submission?.status==='partial';
+ const cloudReady=cloudIsConfigured();
+ const privacyReady=privacyIsConfigured();
+ const turnstileReady=turnstileIsConfigured();
+ const configIssues=[];
+ if(!cloudReady)configIssues.push('Faltan las credenciales de recepción en Supabase / Edge Function (CLOUD_CONFIG).');
+ if(!turnstileReady)configIssues.push('Falta configurar la clave de sitio de Cloudflare Turnstile (CLOUD_CONFIG.turnstileSiteKey).');
+ if(!privacyReady)configIssues.push('Falta completar el responsable, correo real o URL HTTPS de la política de privacidad (PRIVACY_CONFIG).');
+
+ const btnLabel=submitted
+  ?'Expediente enviado y registrado ✓'
+  :(partial?'Reintentar cierre / archivos pendientes':'Enviar brief y archivos de forma segura');
+ const statusText=submitted
+  ?`Expediente recibido correctamente.\nCódigo único: ${state.submission.id}\nFecha de registro: ${state.submission.submittedAt||''}\nEste expediente quedó bloqueado para evitar duplicados.`
+  :(partial
+   ?`El registro base ya fue creado (Código: ${state.submission.id}), pero quedaron archivos o confirmación final pendientes. Pulsa el botón para completar de forma idempotente sin duplicar.`
+   :(configIssues.length
+    ?'La recepción central aún tiene configuración pendiente por parte del estudio. Mientras tanto puedes descargar el expediente ZIP y compartirlo directamente.'
+    :'Recepción central lista: verificación antiautomatización, token de entrega y rutas canónicas activas.'));
+
+ const privacyHeaderHtml=privacyReady
+  ?`<p><strong>Responsable del tratamiento:</strong> ${esc(PRIVACY_CONFIG.controllerName)} (${esc(PRIVACY_CONFIG.contactEmail)}).</p>
+    <p><strong>Finalidad y conservación:</strong> Los datos y archivos adjuntos de esta sesión (<span style="font-family:monospace">${esc(activeDossierId.slice(0,18))}</span>) se utilizan exclusivamente para evaluar, cotizar y ejecutar tu proyecto de marca, conservándose durante ${esc(PRIVACY_CONFIG.retentionPeriod)}. El envío viaja cifrado (HTTPS) hacia un repositorio privado con acceso restringido al equipo autorizado.</p>
+    <p><strong>Derechos del titular y política:</strong> Puedes solicitar acceso, actualización, rectificación o eliminación de tus datos escribiendo a <strong>${esc(PRIVACY_CONFIG.contactEmail)}</strong>. Consulta la <a href="${esc(PRIVACY_CONFIG.policyUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">política completa de tratamiento de datos</a>. <span style="opacity:.8">Versión del aviso: ${esc(PRIVACY_CONFIG.noticeVersion)}.</span></p>`
+  :`<p><strong>Configuración legal pendiente (solo desarrollo/pruebas):</strong> Antes de recibir datos reales de clientes, el estudio debe definir en <code>PRIVACY_CONFIG</code> el responsable legal, un correo operativo de privacidad y el enlace HTTPS a su política de tratamiento de datos.</p>
+    <p><strong>Finalidad prevista y versión:</strong> Evaluación y desarrollo del proyecto bajo aviso versión <code>${esc(PRIVACY_CONFIG.noticeVersion)}</code>. Conservación prevista: ${esc(PRIVACY_CONFIG.retentionPeriod)}.</p>`;
+
+ return `${sectionIntro('Revisa y comparte tu expediente','Comprueba que toda la información esté completa antes de enviarla o descargar tu paquete de respaldo.')}
+ <div class="finish-card"><h3>${esc(state.meta.projectName||'Proyecto sin nombre')} · ${esc(TYPE_LABEL[state.meta.projectType]||'Tipo no seleccionado')}</h3><p>Nuestro equipo utilizará este expediente para construir la estrategia, definir la arquitectura visual (logotipo, isotipo, imagotipo o isologo según corresponda) y diseñar la identidad completa de tu marca.</p></div>
+ <div class="readiness-bar">${readiness.map(r=>`<div class="readiness-item ${r.ready?'':(r.optional?'partial':'missing')}"><b>${esc(r.name)}</b><span>${esc(r.label)}</span></div>`).join('')}</div>
+ ${missing.length&&!submitted?`<div class="validation-box"><h4>Faltan ${missing.length} punto(s) obligatorio(s) antes del envío</h4><p>Completa estos campos para asegurar que el equipo tenga la información mínima indispensable:</p><div class="validation-list">${missing.map(m=>`<div class="validation-item"><span>${esc(m.label)}</span><button type="button" class="mini-btn" data-action="go" data-step="${m.step}">Ir a corregir →</button></div>`).join('')}</div></div>`:''}
+ ${areaField('common.notes','Notas finales o aclaraciones adicionales','¿Hay algo más que debamos saber sobre el proyecto, tiempos o equipo?','Opcional. Lo que escribas aquí se actualizará al instante en el resumen.',2)}
+ <div class="summary-box" id="summary-box">${renderSummary()}</div>
+ <div class="privacy-box">
+  <div class="privacy-details">
+   ${privacyHeaderHtml}
+   <p><strong>Privacidad en equipos compartidos:</strong> Tu borrador se guarda localmente en este navegador y solo se reanuda desde la pestaña activa. En equipos compartidos, pulsa «Borrar este borrador y sus archivos locales» al terminar.</p>
+  </div>
+  <div class="privacy-consent"><input id="privacy-consent" type="checkbox" ${state.common.privacyConsent?'checked':''} ${submitted?'disabled':''}><label for="privacy-consent">He leído el aviso de privacidad (v. ${esc(PRIVACY_CONFIG.noticeVersion)}) y autorizo el envío y tratamiento de mis respuestas y archivos adjuntos para la gestión de este proyecto.${state.common.privacyConsent&&state.common.privacyAcceptedAt?`<br><small style="color:var(--accent)">Aceptado el ${esc(new Date(state.common.privacyAcceptedAt).toLocaleString())}</small>`:''}</label></div>
+ </div>
+ <div class="cloud-submit ${submitted?'locked':''}">
+  <h3>${submitted?'Expediente registrado en recepción':'Enviar proyecto al estudio'}</h3>
+  <p>${submitted?'Tu envío ya fue procesado y verificado en servidor. Si estás en un computador compartido, limpia el dispositivo con el botón inferior.':'Al enviar, se valida tu solicitud en servidor (anti-automatización y límite por IP), se registra un token único y tus archivos se suben con rutas canónicas únicas.'}</p>
+  ${configIssues.length&&!submitted?`<div class="config-alert"><strong>Pendiente de configuración para producción:</strong><br>• ${configIssues.map(esc).join('<br>• ')}</div>`:''}
+  ${!submitted&&cloudReady&&turnstileReady?'<div class="turnstile-wrap"><div id="turnstile-container"></div></div>':''}
+  <button class="btn primary" type="button" data-action="submit-cloud" id="cloud-submit-btn" ${submitted?'disabled':''}>${btnLabel}</button>
+  <div class="cloud-message ${submitted?'success':(partial?'error':'')}" id="cloud-message" role="status">${esc(statusText)}</div>
+ </div>
+ <div class="btn-row" style="margin-top:12px"><button class="btn" type="button" data-action="package">Descargar expediente ZIP</button><button class="btn" type="button" data-action="brand-context">Descargar contexto estratégico (.md)</button><button class="btn" type="button" data-action="copy">Copiar resumen</button><button class="btn" type="button" data-action="txt">Descargar TXT</button><button class="btn" type="button" data-action="json">Descargar JSON</button><button class="btn" type="button" data-action="whatsapp">Preparar mensaje de WhatsApp</button></div>
+ <p class="privacy">El expediente ZIP incluye el resumen legible (Brief.txt), la ficha estructurada para el equipo (brand-context.md), los datos técnicos limpios (Respuestas.json) y tus archivos organizados por categoría.</p>
+ <div class="divider"></div><div class="btn-row"><button class="btn ghost" type="button" data-action="new-dossier">Iniciar un expediente nuevo</button><button class="btn ghost" type="button" data-action="purge-dossier">Borrar este borrador y sus archivos locales</button></div>`;
+}
+
+function formatSliders(){
+ const sl=state.common.sliders||{};
+ return PERSONALITY_SLIDERS.map(s=>`${s.left} vs ${s.right}: ${sl[s.key]||3}/5`).join(' | ');
+}
+
+function buildSections(){
+ const type=state.meta.projectType,sp=state.specific[type]||{};const fmt=v=>Array.isArray(v)?v.join(', '):String(v??'').trim();
+ const make=(obj,keys)=>keys.map(([k,l])=>[l,fmt(obj[k])]).filter(x=>x[1]&&x[1]!=='');
+ const personal=[
+  ['Código de expediente',activeDossierId],
+  ['Nombre del proyecto',state.meta.projectName],
+  ['Estado del nombre',state.meta.nameStatus],
+  ['Opciones candidatas de nombre',state.meta.nameCandidates],
+  ['Sensación buscada en el nombre',state.meta.namingFeeling],
+  ['Idioma o estilo preferido',state.meta.namingLanguage],
+  ['Palabras o conceptos para el nombre',state.meta.namingWords],
+  ['Historia o significado del nombre',state.meta.nameStory],
+  ['Tipo de proyecto',TYPE_LABEL[type]],
+  ['Etapa actual del proyecto',state.meta.stage],
+  ['Estructura del proyecto',state.meta.architecture],
+  ['Líneas o sub-marcas actuales',state.meta.portfolioList],
+  ['Planes de expansión (1–2 años)',state.meta.futureExpansion],
+  ['Ubicación o mercado principal',state.meta.location],
+  ['Sitio web o perfil actual',state.meta.website],
+  ['Contacto principal',state.meta.contact],
+  ['Correo electrónico',state.meta.email],
+  ['Toma de decisiones',state.common.decisionMakers],
+  ['Participantes en aprobación',state.common.decisionNotes],
+  ['Rango de inversión estimado',state.common.budgetRange],
+  ['Versión aviso de privacidad',state.common.privacyConsent?(state.common.privacyNoticeVersion||PRIVACY_CONFIG.noticeVersion):''],
+  ['Fecha de aceptación de privacidad',state.common.privacyConsent&&state.common.privacyAcceptedAt?new Date(state.common.privacyAcceptedAt).toLocaleString():'']
+ ].filter(x=>x[1]&&String(x[1]).trim()!=='');
+
+ const basic=make(state.common,[
+  ['summary','Descripción del proyecto'],
+  ['originStory','Origen y motivación'],
+  ['founderBackground','Experiencia o respaldo del equipo'],
+  ['enemy','Lo que rechaza del sector'],
+  ['coreBelief','Convicción central'],
+  ['mission','Compromiso cotidiano (Misión)'],
+  ['vision','Visión a mediano plazo'],
+  ['values','Valores fundamentales'],
+  ['audience','Cliente o público ideal'],
+  ['audienceDemographics','Perfil demográfico del público'],
+  ['secondaryAudiences','Públicos secundarios'],
+  ['audienceProblem','Problema o deseo que resuelve'],
+  ['audienceLanguage','Expresiones y lenguaje del público'],
+  ['notFor','Para quién NO es este proyecto'],
+  ['keyBenefit','Beneficio principal'],
+  ['difference','Diferenciación clave'],
+  ['proofPoints','Pruebas y credenciales'],
+  ['competitors','Competidores o referentes'],
+  ['categoryCliches','Clichés del sector a evitar'],
+  ['refuseToBe','Límites (lo que no quiere ser)'],
+  ['rebrandTrigger','Motivo del cambio o renovación'],
+  ['auditWorking','Marca actual · Lo que funciona'],
+  ['auditBroken','Marca actual · Lo que falla o frena']
+ ]);
+
+ const specificLabels={
+  artist:[['role','Rol del proyecto'],['genres','Géneros e influencias'],['influences','Referentes musicales'],['position','Proyección'],['soundAtmosphere','Atmósfera sonora']],
+  business:[['sector','Sector'],['market','Mercado'],['businessModel','A quién vende'],['buyingCommittee','Perfiles de decisión comercial'],['salesCycle','Tiempo habitual de decisión'],['positioning','Posicionamiento'],['customerPromise','Promesa al cliente']],
+  tech:[['kind','Tipo de solución'],['stage','Etapa técnica'],['platforms','Plataformas'],['asoKeywords','Palabras clave en tiendas de apps'],['coreExperience','Experiencia principal'],['innovation','Diferenciación tecnológica']],
+  personal:[['profession','Profesión'],['focus','Especialidad o tema principal'],['pov','Punto de vista propio'],['contentFormat','Formatos naturales'],['publicPresence','Presencia pública'],['boundaries','Límites personales']],
+  product:[['category','Categoría'],['purchaseModel','Frecuencia de compra'],['priceTier','Nivel de precio'],['benefit','Beneficio'],['channel','Canales'],['differentiator','Diferenciación']]
+ };
+
+ const verbalAndVisual=make(state.common,[['personality','Cualidades de personalidad']]);
+ verbalAndVisual.push(['Ejes de carácter y comunicación',formatSliders()]);
+ verbalAndVisual.push(...make(state.common,[
+  ['manifestoTone','Actitud narrativa'],
+  ['voiceAdmires','Referentes de comunicación'],
+  ['customerTerm','Cómo llama a su público'],
+  ['tagline','Frase o lema actual'],
+  ['taglineFeedback','Valoración del lema actual'],
+  ['brandExperience','Sensación buscada en la experiencia'],
+  ['vocabularyUse','Palabras clave propias'],
+  ['vocabularyAvoid','Palabras que nunca usaría'],
+  ['markType','Enfoque del identificador visual'],
+  ['markNeeds','Formatos prácticos del identificador'],
+  ['markConstruction','Sensación en formas y letras'],
+  ['symbolsInclude','Símbolos o metáforas a explorar'],
+  ['symbolsAvoid','Símbolos prohibidos'],
+  ['styles','Estilos visuales atractivos'],
+  ['avoid','Qué evitar visualmente'],
+  ['surfaceMode','Ambiente cromático'],
+  ['colors','Colores a considerar'],
+  ['colorsAvoid','Colores a evitar'],
+  ['typographyDir','Estilo de textos y titulares'],
+  ['imageryStyle','Estilo de fotografía o gráfica'],
+  ['iconographyStyle','Estilo de iconos y detalles'],
+  ['existing','Elementos visuales actuales'],
+  ['existingFidelity','Nivel de cambio sobre lo existente'],
+  ['references','Referencias visuales']
+ ]));
+ const paletteLabel={fixed:'Colores definidos que deben conservarse',preferences:'Existen preferencias cromáticas',open:'Abierto a propuesta del estudio'}[state.common.palette];if(paletteLabel)verbalAndVisual.push(['Definición de color',paletteLabel]);
+ if(isAlemontProject()&&sp.logoFidelity)verbalAndVisual.push(['Tratamiento del lettering ALEMONT',sp.logoFidelity]);
+
+ const uses=make(state.common,[
+  ['uses','Aplicaciones prioritarias'],
+  ['activeChannels','Canales activos o prioritarios'],
+  ['scope','Entregables de interés'],
+  ['guidelinesAudience','Guía de marca · Usuarios principales'],
+  ['guidelinesFormat','Guía de marca · Nivel de detalle'],
+  ['packagingType','Empaque · Tipo de envase o soporte'],
+  ['packagingFinish','Empaque · Acabados y sensación'],
+  ['packagingSustainability','Empaque · Sostenibilidad y tiraje'],
+  ['packagingLegal','Empaque · Información obligatoria'],
+  ['deadlineType','Tipo de plazo'],
+  ['deadline','Fecha real de necesidad o hito'],
+  ['launchAudience','Público inicial de presentación'],
+  ['businessGoal12m','Objetivo principal a 12 meses'],
+  ['successMetric','Indicador de éxito'],
+  ['partnerships','Interés en colaboraciones'],
+  ['constraints','Condiciones técnicas especiales'],
+  ['notes','Notas finales']
+ ]);
+ const assets=(state.attachments||[]).map(a=>[a.name,assetCategoryLabel(a.category)+' · '+formatBytes(a.size)]);
+ return [{title:'01 · Proyecto y marco comercial',items:personal},{title:'02 · Esencia, público y diferenciación',items:[...basic,...make(sp,specificLabels[type]||[])]},{title:'03 · Personalidad, voz e identidad visual',items:verbalAndVisual},{title:'04 · Aplicaciones, tiempos y alcance',items:uses},{title:'05 · Archivos adjuntos',items:assets.length?assets:[['Archivos','No se adjuntaron archivos']]}];
+}
+
+function buildStrategicPayload(){
+ const cleanCommon=clone(state.common);
+ return {
+  schemaVersion:'5.2.2',
+  brandContextMarkdown:buildBrandContextMd(),
+  dossierId:activeDossierId,
+  privacy:{
+   accepted:Boolean(state.common.privacyConsent),
+   noticeVersion:state.common.privacyNoticeVersion||PRIVACY_CONFIG.noticeVersion,
+   acceptedAt:state.common.privacyAcceptedAt||null
+  },
+  meta:clone(state.meta),
+  common:cleanCommon,
+  specific:clone(state.specific),
+  declaredAttachments:(state.attachments||[]).map(a=>({
+   id:a.id,
+   name:safeFilename(a.name).slice(0,200),
+   size:Number(a.size),
+   mime:a.mime||resolveValidatedMime(a)||'application/octet-stream',
+   category:a.category
+  }))
+ };
+}
+
+function summaryText(){return 'BRIEF ESTRATÉGICO DE IDENTIDAD · '+(state.meta.projectName||'Proyecto sin nombre')+'\n'+'='.repeat(58)+'\n\n'+buildSections().map(s=>s.title+'\n'+(s.items.length?s.items.map(i=>'• '+i[0]+': '+i[1]).join('\n'):'• Sin respuestas registradas.')).join('\n\n')+'\n\nGenerado con Brief / Identity · Expediente '+activeDossierId}
+
+function buildBrandContextMd(){
+ const type=state.meta.projectType;
+ const sp=state.specific[type]||{};
+ const fmt=v=>Array.isArray(v)?(v.length?v.join(', '):'Por definir'):(String(v??'').trim()||'Por definir');
+ const sl=state.common.sliders||{};
+ const toneDesc=PERSONALITY_SLIDERS.map(s=>`${s.left} (${sl[s.key]||3}/5) ${s.right}`).join('; ');
+ const specificLines=[];
+ if(type==='artist'){
+  if(sp.role?.length)specificLines.push(`- **Rol en escena**: ${fmt(sp.role)}`);
+  if(sp.genres?.length)specificLines.push(`- **Géneros**: ${fmt(sp.genres)}`);
+  if(sp.influences)specificLines.push(`- **Referentes musicales**: ${fmt(sp.influences)}`);
+  if(sp.position?.length)specificLines.push(`- **Proyección**: ${fmt(sp.position)}`);
+  if(sp.soundAtmosphere)specificLines.push(`- **Atmósfera sonora**: ${fmt(sp.soundAtmosphere)}`);
+  if(sp.logoFidelity)specificLines.push(`- **Fidelidad lettering base**: ${fmt(sp.logoFidelity)}`);
+ }else if(type==='business'){
+  if(sp.sector)specificLines.push(`- **Sector**: ${fmt(sp.sector)}`);
+  if(sp.businessModel)specificLines.push(`- **Modelo**: ${fmt(sp.businessModel)}`);
+  if(sp.buyingCommittee)specificLines.push(`- **Comité de compra**: ${fmt(sp.buyingCommittee)}`);
+  if(sp.salesCycle)specificLines.push(`- **Ciclo de venta**: ${fmt(sp.salesCycle)}`);
+  if(sp.customerPromise)specificLines.push(`- **Promesa al cliente**: ${fmt(sp.customerPromise)}`);
+ }else if(type==='tech'){
+  if(sp.kind)specificLines.push(`- **Tipo de solución**: ${fmt(sp.kind)}`);
+  if(sp.coreExperience)specificLines.push(`- **Experiencia central**: ${fmt(sp.coreExperience)}`);
+  if(sp.innovation)specificLines.push(`- **Innovación**: ${fmt(sp.innovation)}`);
+  if(sp.asoKeywords)specificLines.push(`- **Keywords ASO**: ${fmt(sp.asoKeywords)}`);
+ }else if(type==='personal'){
+  if(sp.profession)specificLines.push(`- **Profesión**: ${fmt(sp.profession)}`);
+  if(sp.focus)specificLines.push(`- **Zona de autoridad**: ${fmt(sp.focus)}`);
+  if(sp.pov)specificLines.push(`- **Punto de vista propio**: ${fmt(sp.pov)}`);
+  if(sp.contentFormat?.length)specificLines.push(`- **Formatos naturales**: ${fmt(sp.contentFormat)}`);
+ }else if(type==='product'){
+  if(sp.category)specificLines.push(`- **Categoría de producto**: ${fmt(sp.category)}`);
+  if(sp.purchaseModel)specificLines.push(`- **Modelo de compra**: ${fmt(sp.purchaseModel)}`);
+  if(sp.priceTier)specificLines.push(`- **Gama de precio**: ${fmt(sp.priceTier)}`);
+  if(sp.benefit)specificLines.push(`- **Beneficio clave**: ${fmt(sp.benefit)}`);
+ }
+ return `# Brand Context
+
+## Brand
+- **Dossier ID**: ${activeDossierId}
+- **Name**: ${fmt(state.meta.projectName)} (${fmt(state.meta.nameStatus)})
+- **Name Story**: ${fmt(state.meta.nameStory)}
+- **Naming Brief / Candidates**: ${fmt(state.meta.nameCandidates)} | Sensación: ${fmt(state.meta.namingFeeling)} | Idioma: ${fmt(state.meta.namingLanguage)} | Notas: ${fmt(state.meta.namingWords)}
+- **Category**: ${fmt(TYPE_LABEL[type])}${sp.sector?' ('+fmt(sp.sector)+')':(sp.genres?.length?' ('+fmt(sp.genres)+')':'')}
+- **Description**: ${fmt(state.common.summary)}
+- **Stage**: ${fmt(state.meta.stage)}
+- **Architecture**: ${fmt(state.meta.architecture)} | Portafolio: ${fmt(state.meta.portfolioList)} | Expansión: ${fmt(state.meta.futureExpansion)}
+- **Location / Market**: ${fmt(state.meta.location)}
+- **Website**: ${fmt(state.meta.website)}
+- **Decision Makers**: ${fmt(state.common.decisionMakers)} (${fmt(state.common.decisionNotes)})
+- **Budget Tier**: ${fmt(state.common.budgetRange)}
+
+## Audience
+- **Primary Audience**: ${fmt(state.common.audience)}
+- **Demographics**: ${fmt(state.common.audienceDemographics)}
+- **Secondary Audiences**: ${fmt(state.common.secondaryAudiences)}
+- **Key Problem**: ${fmt(state.common.audienceProblem||state.common.summary)}
+- **Their Language**: ${fmt(state.common.audienceLanguage||sp.soundAtmosphere)}
+- **Who This Brand Is NOT For**: ${fmt(state.common.notFor)}
+
+## Positioning
+- **Key Benefit**: ${fmt(state.common.keyBenefit)}
+- **Differentiation**: ${fmt(state.common.difference)}
+- **Proof Points**: ${fmt(state.common.proofPoints)}
+- **Competitors**: ${fmt(state.common.competitors)}
+- **Category Clichés to Avoid**: ${fmt(state.common.categoryCliches)}
+- **Market Position**: ${sl.positioning>=4?'Premium / Nicho de culto':(sl.positioning<=2?'Accesible / Masivo':'Mid-market / Equilibrado')}
+- **Boundaries (What we refuse to be)**: ${fmt(state.common.refuseToBe)}
+
+## Brand Personality & Voice
+- **Personality Words**: ${fmt(state.common.personality)}
+- **Tone**: ${toneDesc}
+- **Manifesto Tone**: ${fmt(state.common.manifestoTone)}
+- **Voice Admires**: ${fmt(state.common.voiceAdmires)}
+- **Tagline**: ${fmt(state.common.tagline)} (${fmt(state.common.taglineFeedback)})
+- **Customer Terminology**: ${fmt(state.common.customerTerm)}
+- **Vocabulary Use**: ${fmt(state.common.vocabularyUse)}
+- **Vocabulary Avoid**: ${fmt(state.common.vocabularyAvoid)}
+- **Desired Brand Experience**: ${fmt(state.common.brandExperience)}
+
+## Values & Mission
+- **Origin & Spark**: ${fmt(state.common.originStory)}
+- **Founder Background**: ${fmt(state.common.founderBackground)}
+- **Statu Quo / Villain**: ${fmt(state.common.enemy)}
+- **Core Conviction**: ${fmt(state.common.coreBelief)}
+- **Core Values**: ${fmt(state.common.values)}
+- **Mission**: ${fmt(state.common.mission)}
+- **Vision (3-5 Years)**: ${fmt(state.common.vision)}
+
+## Visual Identity System (Strategist & Designer Translation)
+- **Mark Taxonomy Direction**: ${fmt(state.common.markType)}
+- **Logo System Versions Needed**: ${fmt(state.common.markNeeds)}
+- **Mark Construction**: ${fmt(state.common.markConstruction)}
+- **Symbols to Include**: ${fmt(state.common.symbolsInclude)}
+- **Symbols to Avoid**: ${fmt(state.common.symbolsAvoid)}
+- **Visual Styles**: ${fmt(state.common.styles)}
+- **Visual Avoid**: ${fmt(state.common.avoid)}
+- **Surface / Color Mode**: ${fmt(state.common.surfaceMode)}
+- **Palette Approach**: ${fmt(state.common.palette)}${state.common.colors?' ('+fmt(state.common.colors)+')':''} | Evitar colores: ${fmt(state.common.colorsAvoid)}
+- **Typography Direction**: ${fmt(state.common.typographyDir)}
+- **Imagery & Art Style**: ${fmt(state.common.imageryStyle)}
+- **Iconography Style**: ${fmt(state.common.iconographyStyle)}
+- **Existing Assets & Fidelity**: ${fmt(state.common.existing)} (${fmt(state.common.existingFidelity||sp.logoFidelity)})
+- **Visual References**: ${fmt(state.common.references)}
+
+## Goals, Launch & Applications
+- **Primary Goal (12 Months)**: ${fmt(state.common.businessGoal12m)}
+- **Key Metrics**: ${fmt(state.common.successMetric)}
+- **Deliverables Scope**: ${fmt(state.common.scope)}
+- **Priority Touchpoints**: ${fmt(state.common.uses)}
+- **Active / Priority Channels**: ${fmt(state.common.activeChannels)}
+- **Launch Deadline & Type**: ${fmt(state.common.deadline)} (${fmt(state.common.deadlineType)}) · Audiencia inicial: ${fmt(state.common.launchAudience)}
+- **Partnerships / Collabs**: ${fmt(state.common.partnerships)}
+- **Technical Constraints**: ${fmt(state.common.constraints)}
+${needsAuditBlock()?`\n## Audit & Rebrand Diagnosis\n- **Trigger**: ${fmt(state.common.rebrandTrigger)}\n- **What Works (Equity)**: ${fmt(state.common.auditWorking)}\n- **What Is Broken**: ${fmt(state.common.auditBroken)}\n`:''}${needsPackagingBlock()?`\n## Packaging Brief\n- **Structure / Type**: ${fmt(state.common.packagingType)}\n- **Materials & Finish**: ${fmt(state.common.packagingFinish)}\n- **Sustainability & Tier**: ${fmt(state.common.packagingSustainability)}\n- **Legal / Mandatory Info**: ${fmt(state.common.packagingLegal)}\n`:''}${specificLines.length?'\n## Category Specifics\n'+specificLines.join('\n')+'\n':''}`;
+}
+
+function renderNav(){const nav=$('steps-nav');nav.innerHTML=STEP_META.map((s,i)=>`<button type="button" class="step-link ${i===currentStep?'active':''}" data-action="go" data-step="${i}" aria-current="${i===currentStep?'step':'false'}"><span class="step-index">${String(i+1).padStart(2,'0')}</span><span class="step-copy"><b>${['Proyecto','Esencia','Estilo','Usos','Resumen'][i]}</b><small>${['Etapa e inversión','Público y diferencial','Voz e imagen','Formatos y plazos','Revisión y envío'][i]}</small></span></button>`).join('')}
+function setSubmissionFormBusy(busy){
+ const root=$('step-content');
+ if(!root)return;
+ root.querySelectorAll('input,textarea,select,button,.choice,.mark-card,.slider-dot,.recommend-chip,.asset-remove').forEach(el=>{
+  if(busy){
+   if(el.dataset.submitBusyOriginal===undefined)el.dataset.submitBusyOriginal=el.disabled?'1':'0';
+   el.disabled=true;
+   el.setAttribute('aria-disabled','true');
+  }else if(el.dataset.submitBusyOriginal!==undefined){
+   el.disabled=el.dataset.submitBusyOriginal==='1';
+   delete el.dataset.submitBusyOriginal;
+   if(!el.disabled)el.removeAttribute('aria-disabled');
+  }
+ });
+ if(!busy)lockRegisteredDossierControls();
+}
+function lockRegisteredDossierControls(){
+ if(!state.submission?.recordCreated)return;
+ const root=$('step-content');
+ // Una vez creado el registro, las respuestas y la lista de declaraciones quedan congeladas.
+ // Se deja habilitado únicamente el selector de archivos para reponer una declaración faltante.
+ root.querySelectorAll('input:not(#asset-files),textarea,select,.choice,.mark-card,.slider-dot,.recommend-chip,.asset-remove')
+  .forEach(el=>{el.disabled=true;el.setAttribute('aria-disabled','true');if(el.classList.contains('asset-remove'))el.hidden=true;});
+ const fileInput=$('asset-files');
+ if(fileInput)fileInput.disabled=false;
+}
+function renderSupportLinks(){
+ const root=$('support-links');if(!root)return;
+ root.replaceChildren();
+ const email=String(SUPPORT_CONFIG.email||PRIVACY_CONFIG.contactEmail||'').trim();
+ const phone=String(SUPPORT_CONFIG.whatsappE164||'').replace(/\D/g,'');
+ if(!email&&!/^\d{8,15}$/.test(phone))return;
+ const label=document.createElement('span');label.textContent='¿Necesitas ayuda?';root.appendChild(label);
+ if(isValidEmail(email)){
+  const a=document.createElement('a');a.href='mailto:'+email;a.textContent='Escribir al estudio';root.appendChild(a);
+ }
+ if(/^\d{8,15}$/.test(phone)){
+  const a=document.createElement('a');a.href='https://wa.me/'+phone;a.target='_blank';a.rel='noopener noreferrer';a.textContent='WhatsApp';root.appendChild(a);
+ }
+}
+function showSupportNotConfigured(){
+ const msg=$('cloud-message');
+ const email=String(SUPPORT_CONFIG.email||PRIVACY_CONFIG.contactEmail||'').trim();
+ if(msg){msg.textContent=email?'El estudio no ha configurado WhatsApp. Puedes escribir a '+email+'.':'Los canales de soporte aún no están configurados por el estudio.';msg.className='cloud-message error';}
+}
+
+function render(){
+ renderSupportLinks();
+ const meta=STEP_META[currentStep];
+ $('step-kicker').textContent=meta.kicker;
+ $('step-title').textContent=meta.title;
+ $('step-description').textContent=meta.description;
+ $('step-number').textContent=String(currentStep+1).padStart(2,'0');
+ $('progress-label').textContent=`Etapa ${currentStep+1} de 5`;
+ $('progress-percent').textContent=`${(currentStep+1)*20}% del recorrido`;
+ $('progress-fill').style.width=`${(currentStep+1)*20}%`;
+ $('step-content').innerHTML=[renderStep0,renderStep1,renderStep2,renderStep3,renderStep4][currentStep]();
+ if(submissionInFlight)setSubmissionFormBusy(true);else lockRegisteredDossierControls();
+ $('prev-btn').disabled=currentStep===0;
+ $('prev-btn').style.visibility=currentStep===0?'hidden':'visible';
+ $('next-btn').classList.toggle('hidden',currentStep===4);
+ $('next-btn').innerHTML=currentStep===3?'Revisar respuestas <span aria-hidden="true">→</span>':'Continuar <span aria-hidden="true">→</span>';
+ renderNav();
+ renderDossierBar();
+ updateHeroDuration();
+ mountTurnstileIfNeeded();
+}
+function showError(msg){const el=$('step-error');if(el){el.textContent=msg;el.classList.add('show')}}
+function validateStep(){
+ if(currentStep===0){
+  if(!state.meta.projectType){showError('Selecciona el tipo de proyecto para adaptar las preguntas.');return false}
+  if(!state.meta.stage){showError('Indica en qué etapa se encuentra hoy el proyecto.');return false}
+  if(!state.meta.projectName.trim()){showError('Escribe el nombre (o nombre provisional) del proyecto para continuar.');return false}
+  if(!state.meta.contact.trim()){showError('Indica tu nombre y rol para saber quién lidera este brief.');return false}
+  if(!isValidEmail(state.meta.email)){showError('Escribe un correo electrónico válido (ej. nombre@dominio.com).');return false}
+ }
+ if(currentStep===1){
+  if(state.common.summary.trim().length<15){showError('Cuéntanos con un poco más de detalle qué hace el proyecto (mínimo 15 caracteres).');return false}
+  if(state.common.audience.trim().length<10){showError('Describe brevemente a quién quieres llegar con este proyecto.');return false}
+ }
+ if(currentStep===2){
+  if(!state.common.personality.length&&!state.common.styles.length){showError('Elige al menos una cualidad de personalidad o un estilo visual para orientar al equipo.');return false}
+ }
+ if(currentStep===3){
+  if(!state.common.uses.length){showError('Selecciona al menos un lugar o formato donde se usará la marca.');return false}
+ }
+ return true;
+}
+function toggleChoice(btn){const path=btn.dataset.path,val=btn.dataset.value,mode=btn.dataset.mode,current=getPath(path);if(mode==='multi'){const arr=Array.isArray(current)?[...current]:[];const idx=arr.indexOf(val);if(idx>=0)arr.splice(idx,1);else{const max=Number(btn.closest('.field')?.querySelector('.limit-note')?.textContent.match(/\d+/)?.[0]||0);if(max&&arr.length>=max){const err=$('step-error');if(err){err.textContent=`Puedes elegir hasta ${max} opciones en esta pregunta.`;err.classList.add('show')}return}arr.push(val)}setPath(path,arr)}else setPath(path,val);render();}
+function go(step){if(step>currentStep&&!validateStep())return;currentStep=Math.max(0,Math.min(4,step));render();window.scrollTo({top:0,behavior:'smooth'})}
+function download(filename,content,mime){const blob=new Blob([content],{type:mime});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+async function copySummary(){const text=summaryText();try{await navigator.clipboard.writeText(text);$('save-state').textContent='Resumen copiado. Ya puedes compartirlo.'}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('save-state').textContent='Resumen copiado. Ya puedes compartirlo.'}catch(err){$('save-state').textContent='No se pudo copiar; descarga el TXT.'}ta.remove()}}
+function crc32(bytes){let crc=0xffffffff;for(let i=0;i<bytes.length;i++){crc^=bytes[i];for(let j=0;j<8;j++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}return (crc^0xffffffff)>>>0}
+function zipU16(v){const a=new Uint8Array(2);new DataView(a.buffer).setUint16(0,v,true);return a}
+function zipU32(v){const a=new Uint8Array(4);new DataView(a.buffer).setUint32(0,v>>>0,true);return a}
+function concatBytes(parts){const length=parts.reduce((n,p)=>n+p.length,0),out=new Uint8Array(length);let offset=0;for(const part of parts){out.set(part,offset);offset+=part.length}return out}
+function createZip(entries){
+ const encoder=new TextEncoder(),localParts=[],centralParts=[];let offset=0;
+ for(const entry of entries){const name=encoder.encode(entry.name),data=entry.data instanceof Uint8Array?entry.data:new Uint8Array(entry.data),crc=crc32(data);
+  const local=concatBytes([zipU32(0x04034b50),zipU16(20),zipU16(0x0800),zipU16(0),zipU16(0),zipU16(0x21),zipU32(crc),zipU32(data.length),zipU32(data.length),zipU16(name.length),zipU16(0),name,data]);localParts.push(local);
+  const central=concatBytes([zipU32(0x02014b50),zipU16(20),zipU16(20),zipU16(0x0800),zipU16(0),zipU16(0),zipU16(0x21),zipU32(crc),zipU32(data.length),zipU32(data.length),zipU16(name.length),zipU16(0),zipU16(0),zipU16(0),zipU16(0),zipU32(0),zipU32(offset),name]);centralParts.push(central);offset+=local.length;
+ }
+ const central=concatBytes(centralParts),end=concatBytes([zipU32(0x06054b50),zipU16(0),zipU16(0),zipU16(entries.length),zipU16(entries.length),zipU32(central.length),zipU32(offset),zipU16(0)]);
+ return new Blob([...localParts,central,end],{type:'application/zip'});
+}
+async function downloadPackage(){
+ const entries=[],encoder=new TextEncoder(),base=`Brief_${slug(state.meta.projectName)}`;
+ const strategicJson=JSON.stringify(buildStrategicPayload(),null,2);
+ entries.push({name:`${base}/Brief.txt`,data:encoder.encode(summaryText())});
+ entries.push({name:`${base}/brand-context.md`,data:encoder.encode(buildBrandContextMd())});
+ entries.push({name:`${base}/Respuestas.json`,data:encoder.encode(strategicJson)});
+ entries.push({name:`${base}/LEEME.txt`,data:encoder.encode(`EXPEDIENTE DE IDENTIDAD · ${activeDossierId}\n\nEste paquete contiene el brief completo (Brief.txt), el contexto listo para estrategia y diseño (brand-context.md), los datos estratégicos estructurados (Respuestas.json) y los archivos entregados.\nLos archivos se organizan dentro de la carpeta Material_de_referencia.\n`)});
+ const used=new Map();
+ let packedCount=0;
+ for(const item of (state.attachments||[])){
+  const file=assetFiles.get(item.id);if(!file)continue;
+  const original=safeFilename(item.name),count=(used.get(original)||0)+1;used.set(original,count);
+  const unique=count>1?`${count}_${original}`:original;
+  const folder=slug(assetCategoryLabel(item.category));
+  entries.push({name:`${base}/Material_de_referencia/${folder}/${unique}`,data:new Uint8Array(await file.arrayBuffer())});
+  packedCount++;
+ }
+ const blob=createZip(entries),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${base}_expediente.zip`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+ $('save-state').textContent=`Expediente descargado con ${packedCount} archivo(s) adjunto(s).`;
+}
+async function addSelectedAssets(fileList){
+ if(submissionInFlight){$('save-state').textContent='Espera a que termine el envío antes de gestionar adjuntos.';return;}
+ const files=Array.from(fileList||[]);if(!files.length)return;
+ if(state.submission?.recordCreated){
+  try{await assetRestorePromise;}catch(e){}
+ }
+ const current=state.attachments||[];
+ const category=$('asset-category')?.value||'other';
+ let added=0,unpersisted=0;const problems=[];
+ for(const file of files){
+  const validMime=resolveValidatedMime(file);
+  if(!validMime){problems.push(`${file.name}: formato no permitido.`);continue}
+  if(!Number.isInteger(file.size)||file.size<=0){problems.push(`${file.name}: el archivo está vacío o tiene un tamaño inválido.`);continue}
+  if(file.size>MAX_ASSET_FILE_SIZE){problems.push(`${file.name}: supera el límite de ${formatBytes(MAX_ASSET_FILE_SIZE)}.`);continue}
+
+  if(state.submission?.recordCreated){
+   // Solo se permite reponer una declaración existente que perdió su binario local.
+   const expectedName=safeFilename(file.name).slice(0,200);
+   const candidates=current.filter(item=>
+    item.missingBlob===true &&
+    !assetFiles.has(item.id) &&
+    safeFilename(item.name).slice(0,200)===expectedName &&
+    Number(item.size)===file.size &&
+    String(item.mime||item.type||'').toLowerCase()===validMime.toLowerCase()
+   );
+   if(candidates.length===0){
+    problems.push(`${file.name}: no coincide con ningún adjunto previamente declarado y faltante. No se permiten archivos nuevos después del registro.`);
+    continue;
+   }
+   // Si había adjuntos idénticos, se repone uno por selección; una segunda selección repone el siguiente.
+   const item=candidates[0];
+   const res=await storeAsset(activeDossierId,item.id,file);
+   assetFiles.set(item.id,file);
+   item.missingBlob=false;item.persisted=res.ok;item.storageError=res.error||null;
+   added++;
+   if(!res.ok)unpersisted++;
+   continue;
+  }
+
+  if(current.length>=MAX_ASSET_FILES){problems.push(`Límite de ${MAX_ASSET_FILES} archivos alcanzado.`);break}
+  const total=current.reduce((n,a)=>n+(a.size||0),0);
+  if(total+file.size>MAX_ASSET_TOTAL_SIZE){problems.push(`${file.name}: el total de adjuntos no puede superar ${formatBytes(MAX_ASSET_TOTAL_SIZE)}.`);continue}
+  const id=generateId('asset');
+  const res=await storeAsset(activeDossierId,id,file);
+  const meta={id,name:file.name,size:file.size,type:validMime,mime:validMime,category,lastModified:file.lastModified||0,persisted:res.ok,storageError:res.error||null,missingBlob:false};
+  state.attachments.push(meta);assetFiles.set(id,file);added++;
+  if(!res.ok)unpersisted++;
+ }
+ save();render();
+ let msg=problems.length?problems.join(' '):(added?`${added} archivo(s) agregado(s) o repuesto(s).`:'No se agregaron archivos.');
+ if(unpersisted)msg+=` Aviso: ${unpersisted} archivo(s) solo quedaron en memoria temporal.`;
+ $('save-state').textContent=msg;
+}
+async function removeAsset(id){
+ if(submissionInFlight){$('save-state').textContent='No se pueden modificar adjuntos mientras se procesa el envío.';return;}
+ if(state.submission?.recordCreated){
+  const el=$('save-state');
+  if(el)el.textContent='No es posible quitar archivos después de registrar el expediente en servidor.';
+  return;
+ }
+ state.attachments=(state.attachments||[]).filter(a=>a.id!==id);
+ assetFiles.delete(id);
+ const url=assetUrls.get(id);if(url)URL.revokeObjectURL(url);assetUrls.delete(id);
+ await deleteStoredAsset(activeDossierId,id);
+ save();render();
+}
+async function sendReceiptNotification(submissionId,secretToken){
+ if(!notificationIsConfigured())return {configured:false,ok:false};
+ try{
+  const response=await fetch(CLOUD_CONFIG.notifyEndpoint,{
+   method:'POST',
+   headers:{'Content-Type':'application/json','apikey':CLOUD_CONFIG.supabaseAnonKey},
+   body:JSON.stringify({id:submissionId,token:secretToken})
+  });
+  let result={};try{result=await response.json()}catch(e){}
+  return {configured:true,ok:response.ok&&result?.ok===true,studioSent:result?.studioSent===true,clientSent:result?.clientSent===true,error:result?.error||null};
+ }catch(error){return {configured:true,ok:false,error:error?.message||'Error de red'};}
+}
+function receiptNotificationText(result){
+ if(!result?.configured)return '';
+ if(result.ok&&result.studioSent&&result.clientSent)return ' Se enviaron los correos de confirmación.';
+ return ' La recepción quedó registrada, pero el correo automático está pendiente; el estudio puede consultarlo desde el panel.';
+}
+
+async function submitBriefToCloud(){
+ if(submissionInFlight)return;
+ const msg=$('cloud-message'),btn=$('cloud-submit-btn');
+ const show=(text,kind='')=>{if(msg){msg.textContent=text;msg.className='cloud-message '+kind}};
+ const hpVal=($('hp-website')?.value||'').trim();
+ if(hpVal){
+  show('Validación antiautomatización rechazada.','error');
+  return;
+ }
+ if(Date.now()-SESSION_OPENED_AT<5000){
+  show('Por favor revisa brevemente el resumen antes de confirmar el envío.','error');
+  return;
+ }
+ if(isSubmitted()){
+  show(`Este expediente ya fue enviado anteriormente (Código: ${state.submission.id}). No es necesario volver a enviarlo.`,'success');
+  return;
+ }
+ const missing=validateAllSteps();
+ if(missing.length){
+  show(`No se puede enviar todavía: faltan ${missing.length} punto(s) obligatorio(s) marcados en el panel superior.`,'error');
+  render();
+  return;
+ }
+ if(!cloudIsConfigured()){
+  show('La recepción central aún no está configurada por el estudio. Descarga el expediente ZIP y envíalo por correo o WhatsApp.','error');
+  return;
+ }
+ if(!turnstileIsConfigured()){
+  show('La verificación antiautomatización (Cloudflare Turnstile) aún no está configurada por el estudio. Descarga el expediente ZIP como alternativa.','error');
+  return;
+ }
+ if(!privacyIsConfigured()){
+  show('Falta completar la configuración legal y de privacidad (responsable, correo, política HTTPS y plazo de conservación real) antes de recibir datos reales.','error');
+  return;
+ }
+ if(!navigator.onLine){
+  show('No detectamos conexión a internet. Conéctate e inténtalo de nuevo (tus respuestas están a salvo).','error');
+  return;
+ }
+ if(!state.submission?.recordCreated && !turnstileToken){
+  show('Completa la verificación de seguridad (no soy un robot) antes de enviar.','error');
+  return;
+ }
+
+ submissionInFlight=true;
+ setSubmissionFormBusy(true);
+ if(btn){btn.disabled=true;btn.textContent='Enviando respuestas y archivos de forma segura…';}
+ try{
+  const client=getCloudClient();
+  await restoreStoredAssets();
+  if(!state.submission||typeof state.submission!=='object')state.submission={id:null,secretToken:null,status:'draft',recordCreated:false,uploadedFiles:{},submittedAt:null};
+  if(!state.submission.id)state.submission.id=generateId('brief');
+  if(!state.submission.secretToken)state.submission.secretToken=generateSecretToken();
+  if(!state.submission.uploadedFiles)state.submission.uploadedFiles={};
+
+  const submissionId=state.submission.id;
+  const secretToken=state.submission.secretToken;
+  writeTabSession(activeDossierId,state.tabResumeToken,secretToken);
+  const tokenHash=await sha256Hex(secretToken);
+  state.submission.status='submitting';
+  save();
+
+  const strategicPayload=buildStrategicPayload();
+  const declaredFiles=strategicPayload.declaredAttachments;
+
+  if(!state.submission.recordCreated){
+   const resp=await fetch(CLOUD_CONFIG.createSubmissionEndpoint,{
+    method:'POST',
+    headers:{
+     'Content-Type':'application/json',
+     'apikey':CLOUD_CONFIG.supabaseAnonKey
+    },
+    body:JSON.stringify({
+     id:submissionId,
+     submission_token_hash:tokenHash,
+     project_name:state.meta.projectName.trim(),
+     project_type:state.meta.projectType,
+     contact_name:state.meta.contact.trim(),
+     contact_email:state.meta.email.trim(),
+     summary:summaryText(),
+     payload:strategicPayload,
+     declared_files:declaredFiles,
+     privacy_notice_version:state.common.privacyNoticeVersion||PRIVACY_CONFIG.noticeVersion,
+     privacy_accepted_at:state.common.privacyAcceptedAt||new Date().toISOString(),
+     turnstile_token:turnstileToken,
+     hp_website:hpVal
+    })
+   });
+   let result={};
+   try{result=await resp.json();}catch(e){}
+   if(!resp.ok||!result?.ok){
+    state.submission.status='draft';
+    save();
+    resetTurnstile();
+    throw new Error(result?.error||'No fue posible registrar el proyecto en el servidor (HTTP '+resp.status+').');
+   }
+   state.submission.recordCreated=true;
+   save();
+   lockRegisteredDossierControls();
+   resetTurnstile();
+   // Una respuesta perdida puede revelar que el registro ya terminó en un intento anterior.
+   if(result.status && !['receiving','received_with_errors'].includes(result.status)){
+    state.submission.status='submitted';
+    state.submission.submittedAt=new Date().toLocaleString();
+    save();render();
+    const notice=await sendReceiptNotification(submissionId,secretToken);
+    show(`El expediente ya estaba completado en el servidor (Código: ${submissionId}).${receiptNotificationText(notice)}`,'success');
+    return;
+   }
+  }
+
+  const manifest=[],uploadErrors=[];
+  for(const item of (state.attachments||[])){
+   // Ruta física estrictamente canónica: <submission_id>/<asset_id>
+   // El nombre original del cliente vive únicamente en declared_files y asset_manifest.
+   const canonicalPath=`${submissionId}/${item.id}`;
+   const alreadyPath=state.submission.uploadedFiles[item.id];
+   const cleanName=safeFilename(item.name).slice(0,200);
+   const contentType=item.mime||resolveValidatedMime(item)||'application/octet-stream';
+   const file=assetFiles.get(item.id);
+   if(!file){
+    if(alreadyPath===canonicalPath){
+     // El objeto se subió en un intento previo; el RPC verificará que siga existiendo y sea íntegro.
+     manifest.push({id:item.id,name:cleanName,path:canonicalPath,category:item.category,size:Number(item.size),mime:contentType});
+    }else{
+     uploadErrors.push(`${item.name}: el archivo no está disponible. Selecciona un archivo con el mismo nombre, tamaño y tipo declarados para reponerlo.`);
+    }
+    continue;
+   }
+   const {error:uploadError}=await client.storage.from(CLOUD_CONFIG.bucket).upload(canonicalPath,file,{contentType,upsert:true});
+   if(uploadError){
+    uploadErrors.push(`${item.name}: ${uploadError.message}`);
+    continue;
+   }
+   state.submission.uploadedFiles[item.id]=canonicalPath;
+   save();
+   manifest.push({id:item.id,name:cleanName,path:canonicalPath,category:item.category,size:Number(file.size),mime:contentType});
+  }
+
+  const finalStatus=uploadErrors.length?'received_with_errors':'received';
+  const {data:finalResult,error:finalError}=await client.rpc('finalize_brief_submission',{
+   p_id:submissionId,
+   p_token:secretToken,
+   p_asset_manifest:manifest,
+   p_status:finalStatus
+  });
+  if(finalError){
+   state.submission.status='partial';
+   save();
+   throw new Error('El registro fue creado, pero no se pudo cerrar la entrega: '+finalError.message+`\nCódigo de seguimiento: ${submissionId}`);
+  }
+
+  if(finalResult?.status==='received' || ['reviewing','in_progress','completed','archived'].includes(finalResult?.status)){
+   state.submission.status='submitted';
+   state.submission.submittedAt=new Date().toLocaleString();
+   save();render();
+   const notice=await sendReceiptNotification(submissionId,secretToken);
+   show(`El expediente ya estaba finalizado en el servidor (Código: ${submissionId}).${receiptNotificationText(notice)}`,'success');
+   return;
+  }
+
+  if(uploadErrors.length){
+   state.submission.status='partial';
+   save();
+   render();
+   show(`El proyecto se registró (Código: ${submissionId}), pero ${uploadErrors.length} archivo(s) quedaron pendientes:\n${uploadErrors.join('\n')}\nCorrígelo y pulsa "Reintentar cierre / archivos pendientes" (no se duplicará tu registro ni los archivos ya subidos).`,'error');
+   return;
+  }
+
+  state.submission.status='submitted';
+  state.submission.submittedAt=new Date().toLocaleString();
+  save();
+  render();
+  const notice=await sendReceiptNotification(submissionId,secretToken);
+  show(`Tu expediente se recibió correctamente (Código: ${submissionId}).${receiptNotificationText(notice)}`,'success');
+ }catch(error){
+  show(error.message||'Ocurrió un error de red al enviar el proyecto. Tus datos siguen guardados; puedes reintentar o descargar el ZIP.','error');
+  if(btn){btn.disabled=false;btn.textContent=state.submission?.recordCreated?'Reintentar cierre / archivos pendientes':'Reintentar envío';}
+ }finally{
+  submissionInFlight=false;
+  setSubmissionFormBusy(false);
+ }
+}
+
+function handleAction(action,el){
+ if(submissionInFlight && action!=='submit-cloud'){return;}
+ if(action==='submit-cloud'){submitBriefToCloud();return;}
+ if(action==='slider'){setPath('common.sliders.'+el.dataset.key,Number(el.dataset.val));render();return;}
+ if(action==='recommend'){
+  const p=el.dataset.path;
+  const cur=(getPath(p)||'').trim();
+  setPath(p,cur===RECOMMEND_TEXT?'':RECOMMEND_TEXT);
+  render();
+  return;
+ }
+ if(action==='go')go(Number(el.dataset.step));
+ if(action==='copy')copySummary();
+ if(action==='txt')download(`Brief_${slug(state.meta.projectName)}.txt`,summaryText(),'text/plain;charset=utf-8');
+ if(action==='brand-context')download(`brand-context_${slug(state.meta.projectName)}.md`,buildBrandContextMd(),'text/markdown;charset=utf-8');
+ if(action==='json')download(`Brief_${slug(state.meta.projectName)}.json`,JSON.stringify(buildStrategicPayload(),null,2),'application/json;charset=utf-8');
+ if(action==='package')downloadPackage();
+ if(action==='remove-asset')removeAsset(el.dataset.id);
+  if(action==='whatsapp'){
+   const phone=String(SUPPORT_CONFIG.whatsappE164||'').replace(/\D/g,'');
+   const text=summaryText()+'\n\nAdjuntaré también el expediente ZIP con mis archivos de referencia.';
+   if(/^\d{8,15}$/.test(phone))window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(text),'_blank','noopener,noreferrer');
+   else if(isValidEmail(SUPPORT_CONFIG.email||PRIVACY_CONFIG.contactEmail))window.location.href='mailto:'+(SUPPORT_CONFIG.email||PRIVACY_CONFIG.contactEmail)+'?subject='+encodeURIComponent('Brief de identidad · '+(state.meta.projectName||'Proyecto'))+'&body='+encodeURIComponent(text);
+   else showSupportNotConfigured();
+  }
+ if(action==='new-dossier'){
+  if(confirm('Se iniciará un expediente nuevo en blanco para esta pestaña. Si aún no enviaste ni descargaste tu borrador actual, hazlo primero. ¿Continuar?')){
+   purgeCurrentDossierLocal();
+  }
+ }
+ if(action==='purge-dossier'){
+  if(confirm('¿Eliminar permanentemente este borrador y sus archivos adjuntos de este navegador? Esta acción no borra expedientes ya enviados al estudio.')){
+   purgeCurrentDossierLocal();
+  }
+ }
+}
+function slug(v){return String(v||'proyecto').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'')||'proyecto'}
+
+$('dossier-bar').addEventListener('click',e=>{const action=e.target.closest('[data-action]');if(action)handleAction(action.dataset.action,action)});
+$('step-content').addEventListener('click',e=>{const choice=e.target.closest('.choice,.mark-card');if(choice){toggleChoice(choice);return}const action=e.target.closest('[data-action]');if(action)handleAction(action.dataset.action,action)});
+$('step-content').addEventListener('change',e=>{if(e.target&&e.target.id==='asset-files'){addSelectedAssets(e.target.files);e.target.value=''}if(e.target&&e.target.id==='privacy-consent'){state.common.privacyConsent=!!e.target.checked;state.common.privacyNoticeVersion=PRIVACY_CONFIG.noticeVersion;state.common.privacyAcceptedAt=e.target.checked?new Date().toISOString():'';save();if(currentStep===4)render()}});
+$('step-content').addEventListener('input',e=>{const el=e.target;if(el.dataset.path){setPath(el.dataset.path,el.value);if(currentStep===4&&el.dataset.path==='common.notes'){const box=$('summary-box');if(box)box.innerHTML=renderSummary()}}});
+$('next-btn').addEventListener('click',()=>go(currentStep+1));$('prev-btn').addEventListener('click',()=>go(currentStep-1));$('steps-nav').addEventListener('click',e=>{const b=e.target.closest('[data-action="go"]');if(b)go(Number(b.dataset.step))});
+
+initDossierSession().then(()=>{
+ render();
+ assetRestorePromise=restoreStoredAssets();
+ return assetRestorePromise;
+}).then(()=>{if(state.attachments?.length)render()}).catch(error=>{
+ const el=$('save-state');
+ if(el)el.textContent='No fue posible iniciar una sesión aislada: '+(error?.message||'error desconocido');
+});
+</script>
+</body>
+</html>
