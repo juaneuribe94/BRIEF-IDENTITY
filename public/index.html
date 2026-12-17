@@ -154,20 +154,20 @@ const SESSION_OPENED_AT = Date.now();
 
 // CONFIGURACIÓN LEGAL Y RESPONSABLE DEL TRATAMIENTO (obligatoria antes de producción)
 const PRIVACY_CONFIG = {
-  controllerName: '', // Ej.: 'Nombre Legal del Estudio o Persona Responsable'
-  contactEmail: '',   // Ej.: 'privacidad@estudio.com' (correo real y operativo)
-  policyUrl: '',      // Ej.: 'https://estudio.com/politica-de-privacidad'
+  controllerName: 'Juan Uribe',
+  contactEmail: 'juaneuribe94@gmail.com',
+  policyUrl: 'https://chic-granita-d2d82c.netlify.app/politica-de-privacidad.html',
   noticeVersion: '2026-12-v5.2.2',
   retentionPeriod: 'Definir y publicar según la política de retención aprobada por el responsable del tratamiento'
 };
 
 // CONFIGURACIÓN DE RECEPCIÓN CENTRAL (Edge Function + Cloudflare Turnstile + Supabase Storage privado)
 const CLOUD_CONFIG = {
-  supabaseUrl: 'https://TU-PROYECTO.supabase.co',
-  supabaseAnonKey: 'TU_CLAVE_PUBLICABLE_O_ANON',
-  createSubmissionEndpoint: 'https://TU-PROYECTO.supabase.co/functions/v1/create-brief-submission',
-  turnstileSiteKey: 'TU_CLOUDFLARE_TURNSTILE_SITE_KEY',
-  notifyEndpoint: 'https://TU-PROYECTO.supabase.co/functions/v1/notify-brief-submission',
+  supabaseUrl: 'https://brzolkvwgyzlkeyccvti.supabase.co',
+  supabaseAnonKey: 'sb_publishable_lkS9alDcnah1g6Wg9Wc0Jw_Ng6K6zVq',
+  createSubmissionEndpoint: 'https://brzolkvwgyzlkeyccvti.supabase.co/functions/v1/create-brief-submission',
+  turnstileSiteKey: '0x4AAAAAAGzxOnXnm37sr2DO',
+  notifyEndpoint: 'https://brzolkvwgyzlkeyccvti.supabase.co/functions/v1/notify-brief-submission',
   bucket: 'brief-assets'
 };
 // Contactos opcionales: se muestran únicamente cuando el estudio los configure.
